@@ -9,5 +9,8 @@ python scripts/capacity.py
 
 - [Architecture reconciliation and aggregation contract](docs/architecture.md)
 - [Reference evidence](docs/research/source-evidence.md)
+- [Gate 2 workload reconciliation](docs/research/gate2-workload.md)
+- [Gate 2 temporal experiment](docs/research/temporal-gate2.md)
+- [Gate 2 PostgreSQL experiment](docs/research/postgres-gate2.md)
 - [Capacity model and PostgreSQL experiment](docs/research/capacity.md)
 - [Verification record](progress.md)
