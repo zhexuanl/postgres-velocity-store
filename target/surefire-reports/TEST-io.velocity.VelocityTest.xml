@@ -1,0 +1,68 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<testsuite xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:noNamespaceSchemaLocation="https://maven.apache.org/surefire/maven-surefire-plugin/xsd/surefire-test-report.xsd" version="3.0.2" name="io.velocity.VelocityTest" time="0.298" tests="6" errors="0" skipped="0" failures="0" flakes="0">
+  <properties>
+    <property name="java.specification.version" value="25"/>
+    <property name="sun.cpu.isalist" value="amd64"/>
+    <property name="sun.jnu.encoding" value="GBK"/>
+    <property name="java.class.path" value="D:\Project\postgres-velocity-store\target\test-classes;D:\Project\postgres-velocity-store\target\classes;C:\Users\zhexu\.m2\repository\org\junit\jupiter\junit-jupiter\5.14.4\junit-jupiter-5.14.4.jar;C:\Users\zhexu\.m2\repository\org\junit\jupiter\junit-jupiter-api\5.14.4\junit-jupiter-api-5.14.4.jar;C:\Users\zhexu\.m2\repository\org\opentest4j\opentest4j\1.3.0\opentest4j-1.3.0.jar;C:\Users\zhexu\.m2\repository\org\junit\platform\junit-platform-commons\1.14.4\junit-platform-commons-1.14.4.jar;C:\Users\zhexu\.m2\repository\org\apiguardian\apiguardian-api\1.1.2\apiguardian-api-1.1.2.jar;C:\Users\zhexu\.m2\repository\org\junit\jupiter\junit-jupiter-params\5.14.4\junit-jupiter-params-5.14.4.jar;C:\Users\zhexu\.m2\repository\org\junit\jupiter\junit-jupiter-engine\5.14.4\junit-jupiter-engine-5.14.4.jar;C:\Users\zhexu\.m2\repository\org\junit\platform\junit-platform-engine\1.14.4\junit-platform-engine-1.14.4.jar;C:\Users\zhexu\.m2\repository\org\jetbrains\jetCheck\0.3.0\jetCheck-0.3.0.jar;C:\Users\zhexu\.m2\repository\org\jetbrains\annotations\13.0\annotations-13.0.jar;"/>
+    <property name="java.vm.vendor" value="Eclipse Adoptium"/>
+    <property name="sun.arch.data.model" value="64"/>
+    <property name="user.variant" value=""/>
+    <property name="java.vendor.url" value="https://adoptium.net/"/>
+    <property name="os.name" value="Windows 11"/>
+    <property name="java.vm.specification.version" value="25"/>
+    <property name="sun.java.launcher" value="SUN_STANDARD"/>
+    <property name="user.country" value="US"/>
+    <property name="sun.boot.library.path" value="C:\Program Files\Eclipse Adoptium\jdk-25.0.4.101-hotspot\bin"/>
+    <property name="sun.java.command" value="C:\Users\zhexu\AppData\Local\Temp\surefire15854976836490015814\surefirebooter-20261201233142233_3.jar C:\Users\zhexu\AppData\Local\Temp\surefire15854976836490015814 2026-12-01T23-31-42_010-jvmRun1 surefire-20261201233142233_1tmp surefire_0-20261201233142233_2tmp"/>
+    <property name="jdk.debug" value="release"/>
+    <property name="surefire.test.class.path" value="D:\Project\postgres-velocity-store\target\test-classes;D:\Project\postgres-velocity-store\target\classes;C:\Users\zhexu\.m2\repository\org\junit\jupiter\junit-jupiter\5.14.4\junit-jupiter-5.14.4.jar;C:\Users\zhexu\.m2\repository\org\junit\jupiter\junit-jupiter-api\5.14.4\junit-jupiter-api-5.14.4.jar;C:\Users\zhexu\.m2\repository\org\opentest4j\opentest4j\1.3.0\opentest4j-1.3.0.jar;C:\Users\zhexu\.m2\repository\org\junit\platform\junit-platform-commons\1.14.4\junit-platform-commons-1.14.4.jar;C:\Users\zhexu\.m2\repository\org\apiguardian\apiguardian-api\1.1.2\apiguardian-api-1.1.2.jar;C:\Users\zhexu\.m2\repository\org\junit\jupiter\junit-jupiter-params\5.14.4\junit-jupiter-params-5.14.4.jar;C:\Users\zhexu\.m2\repository\org\junit\jupiter\junit-jupiter-engine\5.14.4\junit-jupiter-engine-5.14.4.jar;C:\Users\zhexu\.m2\repository\org\junit\platform\junit-platform-engine\1.14.4\junit-platform-engine-1.14.4.jar;C:\Users\zhexu\.m2\repository\org\jetbrains\jetCheck\0.3.0\jetCheck-0.3.0.jar;C:\Users\zhexu\.m2\repository\org\jetbrains\annotations\13.0\annotations-13.0.jar;"/>
+    <property name="sun.cpu.endian" value="little"/>
+    <property name="user.home" value="C:\Users\zhexu"/>
+    <property name="user.language" value="en"/>
+    <property name="java.specification.vendor" value="Oracle Corporation"/>
+    <property name="java.version.date" value="2026-08-18"/>
+    <property name="java.home" value="C:\Program Files\Eclipse Adoptium\jdk-25.0.4.101-hotspot"/>
+    <property name="file.separator" value="\"/>
+    <property name="basedir" value="D:\Project\postgres-velocity-store"/>
+    <property name="java.vm.compressedOopsMode" value="Zero based"/>
+    <property name="line.separator" value="&#10;"/>
+    <property name="java.vm.specification.vendor" value="Oracle Corporation"/>
+    <property name="java.specification.name" value="Java Platform API Specification"/>
+    <property name="surefire.real.class.path" value="C:\Users\zhexu\AppData\Local\Temp\surefire15854976836490015814\surefirebooter-20261201233142233_3.jar"/>
+    <property name="user.script" value=""/>
+    <property name="sun.management.compiler" value="HotSpot 64-Bit Tiered Compilers"/>
+    <property name="java.runtime.version" value="25.0.4.1+1-LTS"/>
+    <property name="user.name" value="zhexu"/>
+    <property name="stdout.encoding" value="GBK"/>
+    <property name="path.separator" value=";"/>
+    <property name="os.version" value="10.0"/>
+    <property name="java.runtime.name" value="OpenJDK Runtime Environment"/>
+    <property name="file.encoding" value="UTF-8"/>
+    <property name="java.vm.name" value="OpenJDK 64-Bit Server VM"/>
+    <property name="java.vendor.version" value="Temurin-25.0.4.1+1"/>
+    <property name="localRepository" value="C:\Users\zhexu\.m2\repository"/>
+    <property name="java.vendor.url.bug" value="https://github.com/adoptium/adoptium-support/issues"/>
+    <property name="java.io.tmpdir" value="C:\Users\zhexu\AppData\Local\Temp\"/>
+    <property name="java.version" value="25.0.4.1"/>
+    <property name="user.dir" value="D:\Project\postgres-velocity-store"/>
+    <property name="os.arch" value="amd64"/>
+    <property name="java.vm.specification.name" value="Java Virtual Machine Specification"/>
+    <property name="sun.os.patch.level" value=""/>
+    <property name="native.encoding" value="GBK"/>
+    <property name="java.library.path" value="C:\Program Files\Eclipse Adoptium\jdk-25.0.4.101-hotspot\bin;C:\WINDOWS\Sun\Java\bin;C:\WINDOWS\system32;C:\WINDOWS;C:\Users\zhexu\miniconda3;C:\Users\zhexu\miniconda3\Library\mingw-w64\bin;C:\Users\zhexu\miniconda3\Library\usr\bin;C:\Users\zhexu\miniconda3\Library\bin;C:\Users\zhexu\miniconda3\Scripts;C:\Users\zhexu\miniconda3\bin;C:\Users\zhexu\miniconda3\condabin;C:\Program Files\WindowsApps\OpenAI.CodexPrimaryRuntime.v26-1130-87-0_26.1130.87.0_x64__3k8sg7r9htsxt\dependencies\native\powershell;C:\Users\zhexu\.codex\tmp\arg0-windows\codex-arg0ADU1bc;C:\Program Files\WindowsApps\OpenAI.CodexPrimaryRuntime.v26-1130-87-0_26.1130.87.0_x64__3k8sg7r9htsxt\dependencies\native\powershell;C:\Program Files\WindowsApps\OpenAI.CodexPrimaryRuntime.v26-1130-87-0_26.1130.87.0_x64__3k8sg7r9htsxt\dependencies\native\libheif\libheif\bin;C:\Program Files\WindowsApps\OpenAI.CodexPrimaryRuntime.v26-1130-87-0_26.1130.87.0_x64__3k8sg7r9htsxt\dependencies\native\jxrlib\jxrlib\bin;C:\Program Files\WindowsApps\OpenAI.CodexPrimaryRuntime.v26-1130-87-0_26.1130.87.0_x64__3k8sg7r9htsxt\dependencies\native\poppler\Library\bin;C:\Program Files\WindowsApps\OpenAI.CodexPrimaryRuntime.v26-1130-87-0_26.1130.87.0_x64__3k8sg7r9htsxt\dependencies\native\tectonic;C:\Program Files\WindowsApps\OpenAI.CodexPrimaryRuntime.v26-1130-87-0_26.1130.87.0_x64__3k8sg7r9htsxt\dependencies\bin\override;C:\Program Files\Eclipse Adoptium\jdk-25.0.4.101-hotspot\bin;C:\Python312\Scripts;C:\Python312;C:\Program Files\NVIDIA GPU Computing Toolkit\CUDA\v11.8\bin;C:\Program Files\NVIDIA GPU Computing Toolkit\CUDA\v11.8\libnvvp;C:\Program Files (x86)\VMware\VMware Workstation\bin;C:\Program Files\Common Files\Oracle\Java\javapath;C:\Program Files (x86)\Common Files\Oracle\Java\java8path;C:\Program Files (x86)\Common Files\Oracle\Java\javapath;C:\Windows\system32;C:\Windows;C:\Windows\System32\Wbem;C:\Windows\System32\WindowsPowerShell\v1.0;C:\Windows\System32\OpenSSH;C:\Program Files (x86)\NVIDIA Corporation\PhysX\Common;C:\ProgramData\chocolatey\bin;C:\Program Files\Microsoft SQL Server\150\Tools\Binn;C:\Program Files\dotnet;C:\Program Files\Amazon\AWSCLIV2;C:\Program Files\Git\cmd;C:\Users\zhexu\AppData\Roaming\nvm;C:\Program Files\nodejs;C:\Program Files\NVIDIA Corporation\Nsight Compute 2022.3.0;C:\Program Files (x86)\cloudflared;C:\Software;C:\WINDOWS\system32;C:\WINDOWS;C:\WINDOWS\System32\Wbem;C:\WINDOWS\System32\WindowsPowerShell\v1.0;C:\WINDOWS\System32\OpenSSH;C:\Program Files\PuTTY;C:\Program Files (x86)\Tencent\微信web开发者工具\dll;C:\ProgramData\chocolatey\lib\maven\apache-maven-3.9.9\bin;C:\Program Files\NVIDIA Corporation\NVIDIA app\NvDLISR;C:\ProgramData\oc;D:\Project\eaglemq;C:\Program Files\Git LFS;C:\Users\zhexu\AppData\Local\Microsoft\WindowsApps;C:\Users\zhexu\miniconda3;C:\Users\zhexu\miniconda3\Scripts;C:\Users\zhexu\miniconda3\Library\bin;C:\Program Files\swigwin-4.4.0;C:\Program Files\Java\jdk-21\bin;D:\AppData\Local\Android\Sdk\platform-tools;C:\Program Files\Microsoft SQL Server\170\Tools\Binn;C:\Program Files\Microsoft SQL Server\Client SDK\ODBC\170\Tools\Binn;C:\Program Files\Go\bin;C:\Program Files\GitHub CLI;C:\Program Files\k6;C:\Program Files\Rancher Desktop\resources\resources\win32\bin;C:\Program Files\Rancher Desktop\resources\resources\win32\docker-cli-plugins;C:\Program Files\Rancher Desktop\resources\resources\linux\bin;C:\Program Files\Rancher Desktop\resources\resources\linux\docker-cli-plugins;C:\Program Files\PowerShell\7;C:\Users\zhexu\AppData\Local\codegraph\current\bin;C:\Users\zhexu\.cargo\bin;C:\Users\zhexu\.local\bin;C:\Program Files\JetBrains\IntelliJ IDEA 2023.3.6\bin;C:\Users\zhexu\AppData\Local\Programs\Microsoft VS Code\bin;C:\Users\zhexu\.dotnet\tools;C:\Users\zhexu\go\bin;C:\Users\zhexu\AppData\Local\Coursier\data\bin;C:\Users\zhexu\AppData\Roaming\npm;C:\Users\zhexu\AppData\Local\JetBrains\Toolbox\scripts;C:\Program Files\Azure Data Studio\bin;C:\Users\zhexu\AppData\Local\GitHubDesktop\bin;C:\Users\zhexu\AppData\Local\Programs\Ollama;C:\Users\zhexu\.bun\bin;C:\Users\zhexu\AppData\Local\Microsoft\WinGet\Packages\0xJacky.nginx-ui_Microsoft.Winget.Source_8wekyb3d8bbwe;C:\Users\zhexu\AppData\Local\Google\Cloud SDK\google-cloud-sdk\bin;C:\Program Files\Obsidian;C:\Users\zhexu\AppData\Local\Microsoft\WinGet\Packages\Mozilla.SOPS_Microsoft.Winget.Source_8wekyb3d8bbwe;C:\Users\zhexu\AppData\Local\Microsoft\WinGet\Packages\FiloSottile.age_Microsoft.Winget.Source_8wekyb3d8bbwe\age;C:\Users\zhexu\AppData\Local\Microsoft\WinGet\Packages\BurntSushi.ripgrep.MSVC_Microsoft.Winget.Source_8wekyb3d8bbwe\ripgrep-15.1.0-x86_64-pc-windows-msvc;C:\Users\zhexu\tools\thrift-0.24.0;C:\Users\zhexu\AppData\Local\PowerToys\DSCModules;C:\Users\zhexu\AppData\Local\Programs\Microsoft VS Code\bin\copilot-shim;C:\Users\zhexu\AppData\Local\Microsoft\WinGet\Packages\Microsoft.Aspire_Microsoft.Winget.Source_8wekyb3d8bbwe;C:\Program Files\WindowsApps\OpenAI.CodexPrimaryRuntime.v26-1130-87-0_26.1130.87.0_x64__3k8sg7r9htsxt\dependencies\bin\fallback;C:\Program Files\WindowsApps\OpenAI.CodexPrimaryRuntime.v26-1130-87-0_26.1130.87.0_x64__3k8sg7r9htsxt\dependencies\node\bin;C:\Program Files\WindowsApps\OpenAI.CodexPrimaryRuntime.v26-1130-87-0_26.1130.87.0_x64__3k8sg7r9htsxt\dependencies\native\git\cmd;C:\Program Files\WindowsApps\OpenAI.Codex_26.1120.6357.0_x64__2p2nqsd0c76g0\app\resources;."/>
+    <property name="java.vm.info" value="mixed mode, sharing"/>
+    <property name="stderr.encoding" value="GBK"/>
+    <property name="java.vendor" value="Eclipse Adoptium"/>
+    <property name="java.vm.version" value="25.0.4.1+1-LTS"/>
+    <property name="stdin.encoding" value="GBK"/>
+    <property name="sun.io.unicode.encoding" value="UnicodeLittle"/>
+    <property name="java.class.version" value="69.0"/>
+  </properties>
+  <testcase name="signedEndpointsDoNotWrap" classname="io.velocity.VelocityTest" time="0.05"/>
+  <testcase name="rejectsRepeatedContributionIdentityEvenOutsideRequestedScope" classname="io.velocity.VelocityTest" time="0.003"/>
+  <testcase name="preservesWideSumsNonterminatingAveragesAndNulls" classname="io.velocity.VelocityTest" time="0.004"/>
+  <testcase name="sharedExecutionMatchesIndependentScan" classname="io.velocity.VelocityTest" time="0.201"/>
+  <testcase name="sharedEndpointsPreserveEachOfOverOneHundredOutputs" classname="io.velocity.VelocityTest" time="0.004"/>
+  <testcase name="keepsEntityNamespacesCurrenciesAndPredicatesDistinct" classname="io.velocity.VelocityTest" time="0.002"/>
+</testsuite>

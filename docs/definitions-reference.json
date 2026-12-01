@@ -1,0 +1,2362 @@
+{
+  "entities": [
+    {
+      "meta_data": {"name": "card", "team": "reference", "version": 1, "description": "reference-workload.md section 3, base entity"},
+      "keys": [{"name": "card_ref", "type": "VALUE_TYPE_STRING"}]
+    },
+    {
+      "meta_data": {"name": "customer", "team": "reference", "version": 1, "description": "reference-workload.md section 3, base entity"},
+      "keys": [{"name": "customer_id", "type": "VALUE_TYPE_STRING"}]
+    },
+    {
+      "meta_data": {"name": "account", "team": "reference", "version": 1, "description": "reference-workload.md section 3, base entity"},
+      "keys": [{"name": "account_id", "type": "VALUE_TYPE_STRING"}]
+    },
+    {
+      "meta_data": {"name": "device", "team": "reference", "version": 1, "description": "reference-workload.md section 3, base entity"},
+      "keys": [{"name": "device_id", "type": "VALUE_TYPE_STRING"}]
+    },
+    {
+      "meta_data": {"name": "ip", "team": "reference", "version": 1, "description": "reference-workload.md section 3, base entity"},
+      "keys": [{"name": "ip", "type": "VALUE_TYPE_STRING"}]
+    },
+    {
+      "meta_data": {"name": "contact", "team": "reference", "version": 1, "description": "reference-workload.md section 3, base entity"},
+      "keys": [{"name": "contact_hash", "type": "VALUE_TYPE_STRING"}]
+    },
+    {
+      "meta_data": {"name": "beneficiary", "team": "reference", "version": 1, "description": "reference-workload.md section 3, base entity"},
+      "keys": [{"name": "beneficiary_ref", "type": "VALUE_TYPE_STRING"}]
+    },
+    {
+      "meta_data": {"name": "merchant", "team": "reference", "version": 1, "description": "reference-workload.md section 3, base entity"},
+      "keys": [{"name": "merchant_id", "type": "VALUE_TYPE_STRING"}]
+    },
+    {
+      "meta_data": {"name": "terminal", "team": "reference", "version": 1, "description": "reference-workload.md section 3, base entity"},
+      "keys": [{"name": "terminal_id", "type": "VALUE_TYPE_STRING"}]
+    },
+    {
+      "meta_data": {"name": "card_x_merchant", "team": "reference", "version": 1, "description": "reference-workload.md section 3, combination"},
+      "keys": [{"name": "card_ref", "type": "VALUE_TYPE_STRING"}, {"name": "merchant_id", "type": "VALUE_TYPE_STRING"}]
+    },
+    {
+      "meta_data": {"name": "card_x_mcc", "team": "reference", "version": 1, "description": "reference-workload.md section 3, combination"},
+      "keys": [{"name": "card_ref", "type": "VALUE_TYPE_STRING"}, {"name": "mcc", "type": "VALUE_TYPE_STRING"}]
+    },
+    {
+      "meta_data": {"name": "card_x_merchant_country", "team": "reference", "version": 1, "description": "reference-workload.md section 3, combination"},
+      "keys": [{"name": "card_ref", "type": "VALUE_TYPE_STRING"}, {"name": "merchant_country", "type": "VALUE_TYPE_STRING"}]
+    },
+    {
+      "meta_data": {"name": "card_x_device", "team": "reference", "version": 1, "description": "reference-workload.md section 3, combination"},
+      "keys": [{"name": "card_ref", "type": "VALUE_TYPE_STRING"}, {"name": "device_id", "type": "VALUE_TYPE_STRING"}]
+    },
+    {
+      "meta_data": {"name": "card_x_ip", "team": "reference", "version": 1, "description": "reference-workload.md section 3, combination"},
+      "keys": [{"name": "card_ref", "type": "VALUE_TYPE_STRING"}, {"name": "ip", "type": "VALUE_TYPE_STRING"}]
+    },
+    {
+      "meta_data": {"name": "card_x_terminal", "team": "reference", "version": 1, "description": "reference-workload.md section 3, combination"},
+      "keys": [{"name": "card_ref", "type": "VALUE_TYPE_STRING"}, {"name": "terminal_id", "type": "VALUE_TYPE_STRING"}]
+    },
+    {
+      "meta_data": {"name": "customer_x_merchant", "team": "reference", "version": 1, "description": "reference-workload.md section 3, combination"},
+      "keys": [{"name": "customer_id", "type": "VALUE_TYPE_STRING"}, {"name": "merchant_id", "type": "VALUE_TYPE_STRING"}]
+    },
+    {
+      "meta_data": {"name": "customer_x_device", "team": "reference", "version": 1, "description": "reference-workload.md section 3, combination"},
+      "keys": [{"name": "customer_id", "type": "VALUE_TYPE_STRING"}, {"name": "device_id", "type": "VALUE_TYPE_STRING"}]
+    },
+    {
+      "meta_data": {"name": "customer_x_ip", "team": "reference", "version": 1, "description": "reference-workload.md section 3, combination"},
+      "keys": [{"name": "customer_id", "type": "VALUE_TYPE_STRING"}, {"name": "ip", "type": "VALUE_TYPE_STRING"}]
+    },
+    {
+      "meta_data": {"name": "customer_x_ip_country", "team": "reference", "version": 1, "description": "reference-workload.md section 3, combination"},
+      "keys": [{"name": "customer_id", "type": "VALUE_TYPE_STRING"}, {"name": "ip_country", "type": "VALUE_TYPE_STRING"}]
+    },
+    {
+      "meta_data": {"name": "customer_x_ip_asn", "team": "reference", "version": 1, "description": "reference-workload.md section 3, combination"},
+      "keys": [{"name": "customer_id", "type": "VALUE_TYPE_STRING"}, {"name": "ip_asn", "type": "VALUE_TYPE_STRING"}]
+    },
+    {
+      "meta_data": {"name": "customer_x_beneficiary", "team": "reference", "version": 1, "description": "reference-workload.md section 3, combination"},
+      "keys": [{"name": "customer_id", "type": "VALUE_TYPE_STRING"}, {"name": "beneficiary_ref", "type": "VALUE_TYPE_STRING"}]
+    },
+    {
+      "meta_data": {
+        "name": "customer_x_beneficiary_bank",
+        "team": "reference",
+        "version": 1,
+        "description": "reference-workload.md section 3, combination"
+      },
+      "keys": [{"name": "customer_id", "type": "VALUE_TYPE_STRING"}, {"name": "beneficiary_bank", "type": "VALUE_TYPE_STRING"}]
+    },
+    {
+      "meta_data": {"name": "account_x_beneficiary", "team": "reference", "version": 1, "description": "reference-workload.md section 3, combination"},
+      "keys": [{"name": "account_id", "type": "VALUE_TYPE_STRING"}, {"name": "beneficiary_ref", "type": "VALUE_TYPE_STRING"}]
+    },
+    {
+      "meta_data": {"name": "device_x_merchant", "team": "reference", "version": 1, "description": "reference-workload.md section 3, combination"},
+      "keys": [{"name": "device_id", "type": "VALUE_TYPE_STRING"}, {"name": "merchant_id", "type": "VALUE_TYPE_STRING"}]
+    },
+    {
+      "meta_data": {"name": "device_x_ip", "team": "reference", "version": 1, "description": "reference-workload.md section 3, combination"},
+      "keys": [{"name": "device_id", "type": "VALUE_TYPE_STRING"}, {"name": "ip", "type": "VALUE_TYPE_STRING"}]
+    },
+    {
+      "meta_data": {"name": "device_x_beneficiary", "team": "reference", "version": 1, "description": "reference-workload.md section 3, combination"},
+      "keys": [{"name": "device_id", "type": "VALUE_TYPE_STRING"}, {"name": "beneficiary_ref", "type": "VALUE_TYPE_STRING"}]
+    },
+    {
+      "meta_data": {"name": "ip_x_merchant", "team": "reference", "version": 1, "description": "reference-workload.md section 3, combination"},
+      "keys": [{"name": "ip", "type": "VALUE_TYPE_STRING"}, {"name": "merchant_id", "type": "VALUE_TYPE_STRING"}]
+    },
+    {
+      "meta_data": {"name": "ip_x_beneficiary", "team": "reference", "version": 1, "description": "reference-workload.md section 3, combination"},
+      "keys": [{"name": "ip", "type": "VALUE_TYPE_STRING"}, {"name": "beneficiary_ref", "type": "VALUE_TYPE_STRING"}]
+    },
+    {
+      "meta_data": {"name": "merchant_x_bin", "team": "reference", "version": 1, "description": "reference-workload.md section 3, combination"},
+      "keys": [{"name": "merchant_id", "type": "VALUE_TYPE_STRING"}, {"name": "bin", "type": "VALUE_TYPE_STRING"}]
+    },
+    {
+      "meta_data": {"name": "merchant_x_ip_country", "team": "reference", "version": 1, "description": "reference-workload.md section 3, combination"},
+      "keys": [{"name": "merchant_id", "type": "VALUE_TYPE_STRING"}, {"name": "ip_country", "type": "VALUE_TYPE_STRING"}]
+    },
+    {
+      "meta_data": {"name": "terminal_x_bin", "team": "reference", "version": 1, "description": "reference-workload.md section 3, combination"},
+      "keys": [{"name": "terminal_id", "type": "VALUE_TYPE_STRING"}, {"name": "bin", "type": "VALUE_TYPE_STRING"}]
+    }
+  ],
+  "group_bys": [
+    {
+      "meta_data": {"name": "card_att123_e", "team": "reference", "version": 1},
+      "entity": "card",
+      "entity_version": 1,
+      "sources": [
+        {
+          "events": {
+            "event_types": ["card.ecom.auth.requested", "card.pos.auth.requested", "card.atm.auth.requested"],
+            "query": {"selects": {"card_ref": "data.card_ref"}}
+          }
+        }
+      ],
+      "aggregations": [
+        {
+          "operation": "OPERATION_COUNT",
+          "include_current": true,
+          "windows": [
+            {"kind": "WINDOW_KIND_LAST", "length": 1, "unit": "TIME_UNIT_MINUTE", "name": "card_att_cnt_1m"},
+            {"kind": "WINDOW_KIND_LAST", "length": 10, "unit": "TIME_UNIT_MINUTE", "name": "card_att_cnt_10m"},
+            {"kind": "WINDOW_KIND_LAST", "length": 1, "unit": "TIME_UNIT_HOUR", "name": "card_att_cnt_1h"},
+            {"kind": "WINDOW_KIND_LAST", "length": 24, "unit": "TIME_UNIT_HOUR", "name": "card_att_cnt_24h"},
+            {"kind": "WINDOW_KIND_LAST", "length": 30, "unit": "TIME_UNIT_DAY", "name": "card_att_cnt_30d"}
+          ]
+        },
+        {
+          "operation": "OPERATION_COUNT",
+          "include_current": true,
+          "where": "double(data.billing_amount) < 2.0",
+          "windows": [
+            {"kind": "WINDOW_KIND_LAST", "length": 1, "unit": "TIME_UNIT_HOUR", "name": "card_att_test_1h"},
+            {"kind": "WINDOW_KIND_LAST", "length": 24, "unit": "TIME_UNIT_HOUR", "name": "card_att_test_24h"}
+          ]
+        },
+        {
+          "operation": "OPERATION_COUNT",
+          "include_current": true,
+          "where": "double(data.billing_amount) >= 500.0",
+          "windows": [{"kind": "WINDOW_KIND_LAST", "length": 24, "unit": "TIME_UNIT_HOUR", "name": "card_att_big_24h"}]
+        },
+        {
+          "operation": "OPERATION_COUNT",
+          "include_current": true,
+          "where": "data.local_hour < 6",
+          "windows": [{"kind": "WINDOW_KIND_LAST", "length": 30, "unit": "TIME_UNIT_DAY", "name": "card_att_night_30d"}]
+        }
+      ]
+    },
+    {
+      "meta_data": {"name": "card_out_e", "team": "reference", "version": 1},
+      "entity": "card",
+      "entity_version": 1,
+      "sources": [
+        {
+          "events": {
+            "event_types": ["card.auth.completed"],
+            "query": {"selects": {"card_ref": "data.card_ref", "billing_amount": "double(data.billing_amount)"}}
+          }
+        }
+      ],
+      "aggregations": [
+        {
+          "operation": "OPERATION_COUNT",
+          "include_current": false,
+          "where": "!data.approved",
+          "windows": [
+            {"kind": "WINDOW_KIND_LAST", "length": 10, "unit": "TIME_UNIT_MINUTE", "name": "card_out_decl_10m"},
+            {"kind": "WINDOW_KIND_LAST", "length": 1, "unit": "TIME_UNIT_HOUR", "name": "card_out_decl_1h"},
+            {"kind": "WINDOW_KIND_LAST", "length": 24, "unit": "TIME_UNIT_HOUR", "name": "card_out_decl_24h"},
+            {"kind": "WINDOW_KIND_LAST", "length": 7, "unit": "TIME_UNIT_DAY", "name": "card_out_decl_7d"}
+          ]
+        },
+        {
+          "operation": "OPERATION_COUNT",
+          "include_current": false,
+          "where": "data.response_code in [\"14\", \"54\", \"55\", \"59\", \"82\", \"N7\"]",
+          "windows": [
+            {"kind": "WINDOW_KIND_LAST", "length": 1, "unit": "TIME_UNIT_HOUR", "name": "card_out_fraud_1h"},
+            {"kind": "WINDOW_KIND_LAST", "length": 24, "unit": "TIME_UNIT_HOUR", "name": "card_out_fraud_24h"}
+          ]
+        },
+        {
+          "operation": "OPERATION_SUM",
+          "input_column": "billing_amount",
+          "include_current": false,
+          "scale": 2,
+          "where": "data.approved",
+          "windows": [
+            {"kind": "WINDOW_KIND_LAST", "length": 1, "unit": "TIME_UNIT_HOUR", "name": "card_out_sum_1h"},
+            {"kind": "WINDOW_KIND_LAST", "length": 24, "unit": "TIME_UNIT_HOUR", "name": "card_out_sum_24h"},
+            {"kind": "WINDOW_KIND_LAST", "length": 7, "unit": "TIME_UNIT_DAY", "name": "card_out_sum_7d"},
+            {"kind": "WINDOW_KIND_LAST", "length": 30, "unit": "TIME_UNIT_DAY", "name": "card_out_sum_30d"},
+            {"kind": "WINDOW_KIND_THIS", "unit": "TIME_UNIT_DAY", "name": "card_out_sum_td"},
+            {"kind": "WINDOW_KIND_THIS", "unit": "TIME_UNIT_MONTH", "name": "card_out_sum_tm"},
+            {"kind": "WINDOW_KIND_PREVIOUS", "unit": "TIME_UNIT_MONTH", "name": "card_out_sum_pm"}
+          ]
+        },
+        {
+          "operation": "OPERATION_COUNT",
+          "include_current": false,
+          "where": "data.approved",
+          "windows": [
+            {"kind": "WINDOW_KIND_LAST", "length": 24, "unit": "TIME_UNIT_HOUR", "name": "card_out_appr_24h"},
+            {"kind": "WINDOW_KIND_LAST", "length": 7, "unit": "TIME_UNIT_DAY", "name": "card_out_appr_7d"},
+            {"kind": "WINDOW_KIND_LAST", "length": 30, "unit": "TIME_UNIT_DAY", "name": "card_out_appr_30d"},
+            {"kind": "WINDOW_KIND_LAST", "length": 365, "unit": "TIME_UNIT_DAY", "name": "card_out_appr_365d"}
+          ]
+        },
+        {
+          "operation": "OPERATION_AVERAGE",
+          "input_column": "billing_amount",
+          "include_current": false,
+          "scale": 2,
+          "where": "data.approved",
+          "windows": [
+            {"kind": "WINDOW_KIND_LAST", "length": 30, "unit": "TIME_UNIT_DAY", "name": "card_out_avg_30d"},
+            {"kind": "WINDOW_KIND_LAST", "length": 90, "unit": "TIME_UNIT_DAY", "name": "card_out_avg_90d"}
+          ]
+        },
+        {
+          "operation": "OPERATION_MAX",
+          "input_column": "billing_amount",
+          "include_current": false,
+          "scale": 2,
+          "where": "data.approved",
+          "windows": [{"kind": "WINDOW_KIND_LAST", "length": 90, "unit": "TIME_UNIT_DAY", "name": "card_out_max_90d"}]
+        },
+        {
+          "operation": "OPERATION_VARIANCE",
+          "input_column": "billing_amount",
+          "include_current": false,
+          "scale": 2,
+          "where": "data.approved",
+          "windows": [{"kind": "WINDOW_KIND_LAST", "length": 90, "unit": "TIME_UNIT_DAY", "name": "card_out_var_90d"}]
+        },
+        {
+          "operation": "OPERATION_SUM",
+          "input_column": "billing_amount",
+          "include_current": false,
+          "scale": 2,
+          "where": "data.approved && data.mcc in [\"4829\", \"6051\", \"6540\", \"7995\"]",
+          "windows": [
+            {"kind": "WINDOW_KIND_LAST", "length": 24, "unit": "TIME_UNIT_HOUR", "name": "card_out_sumhr_24h"},
+            {"kind": "WINDOW_KIND_LAST", "length": 30, "unit": "TIME_UNIT_DAY", "name": "card_out_sumhr_30d"}
+          ]
+        }
+      ]
+    },
+    {
+      "meta_data": {"name": "card_att12_e", "team": "reference", "version": 1},
+      "entity": "card",
+      "entity_version": 1,
+      "sources": [
+        {
+          "events": {
+            "event_types": ["card.ecom.auth.requested", "card.pos.auth.requested"],
+            "query": {
+              "selects": {
+                "card_ref": "data.card_ref",
+                "merchant_id": "data.merchant_id",
+                "merchant_country": "data.merchant_country",
+                "mcc": "data.mcc"
+              }
+            }
+          }
+        }
+      ],
+      "aggregations": [
+        {
+          "operation": "OPERATION_COUNT",
+          "include_current": true,
+          "where": "data.merchant_country != data.card_country",
+          "windows": [
+            {"kind": "WINDOW_KIND_LAST", "length": 24, "unit": "TIME_UNIT_HOUR", "name": "card_att_xb_24h"},
+            {"kind": "WINDOW_KIND_LAST", "length": 30, "unit": "TIME_UNIT_DAY", "name": "card_att_xb_30d"}
+          ]
+        },
+        {
+          "operation": "OPERATION_UNIQUE_COUNT",
+          "input_column": "merchant_id",
+          "include_current": true,
+          "windows": [
+            {"kind": "WINDOW_KIND_LAST", "length": 1, "unit": "TIME_UNIT_HOUR", "name": "card_att_umer_1h"},
+            {"kind": "WINDOW_KIND_LAST", "length": 24, "unit": "TIME_UNIT_HOUR", "name": "card_att_umer_24h"},
+            {"kind": "WINDOW_KIND_LAST", "length": 30, "unit": "TIME_UNIT_DAY", "name": "card_att_umer_30d"}
+          ]
+        },
+        {
+          "operation": "OPERATION_UNIQUE_COUNT",
+          "input_column": "merchant_country",
+          "include_current": true,
+          "windows": [
+            {"kind": "WINDOW_KIND_LAST", "length": 24, "unit": "TIME_UNIT_HOUR", "name": "card_att_uctry_24h"},
+            {"kind": "WINDOW_KIND_LAST", "length": 30, "unit": "TIME_UNIT_DAY", "name": "card_att_uctry_30d"}
+          ]
+        },
+        {
+          "operation": "OPERATION_UNIQUE_COUNT",
+          "input_column": "mcc",
+          "include_current": true,
+          "windows": [{"kind": "WINDOW_KIND_LAST", "length": 24, "unit": "TIME_UNIT_HOUR", "name": "card_att_umcc_24h"}]
+        }
+      ]
+    },
+    {
+      "meta_data": {"name": "card_ref_e", "team": "reference", "version": 1},
+      "entity": "card",
+      "entity_version": 1,
+      "sources": [
+        {
+          "events": {
+            "event_types": ["card.refund.posted"],
+            "query": {"selects": {"card_ref": "data.card_ref", "billing_amount": "double(data.billing_amount)"}}
+          }
+        }
+      ],
+      "aggregations": [
+        {
+          "operation": "OPERATION_COUNT",
+          "include_current": false,
+          "windows": [{"kind": "WINDOW_KIND_LAST", "length": 30, "unit": "TIME_UNIT_DAY", "name": "card_ref_cnt_30d"}]
+        },
+        {
+          "operation": "OPERATION_SUM",
+          "input_column": "billing_amount",
+          "include_current": false,
+          "scale": 2,
+          "windows": [{"kind": "WINDOW_KIND_LAST", "length": 30, "unit": "TIME_UNIT_DAY", "name": "card_ref_sum_30d"}]
+        }
+      ]
+    },
+    {
+      "meta_data": {"name": "card_sca_e", "team": "reference", "version": 1},
+      "entity": "card",
+      "entity_version": 1,
+      "sources": [{"events": {"event_types": ["card.sca.completed"], "query": {"selects": {"card_ref": "data.card_ref"}}}}],
+      "aggregations": [
+        {
+          "operation": "OPERATION_COUNT",
+          "include_current": false,
+          "where": "data.result in [\"failed\", \"abandoned\"]",
+          "windows": [
+            {"kind": "WINDOW_KIND_LAST", "length": 1, "unit": "TIME_UNIT_HOUR", "name": "card_sca_fail_1h"},
+            {"kind": "WINDOW_KIND_LAST", "length": 24, "unit": "TIME_UNIT_HOUR", "name": "card_sca_fail_24h"}
+          ]
+        }
+      ]
+    },
+    {
+      "meta_data": {"name": "card_cact_e", "team": "reference", "version": 1},
+      "entity": "card",
+      "entity_version": 1,
+      "sources": [{"events": {"event_types": ["card.activity.changed"], "query": {"selects": {"card_ref": "data.card_ref"}}}}],
+      "aggregations": [
+        {
+          "operation": "OPERATION_COUNT",
+          "include_current": false,
+          "where": "data.action in [\"activation\", \"pin_change\", \"reissue\"]",
+          "windows": [
+            {"kind": "WINDOW_KIND_LAST", "length": 7, "unit": "TIME_UNIT_DAY", "name": "card_cact_chg_7d"},
+            {"kind": "WINDOW_KIND_LAST", "length": 30, "unit": "TIME_UNIT_DAY", "name": "card_cact_chg_30d"}
+          ]
+        }
+      ]
+    },
+    {
+      "meta_data": {"name": "card_wal_e", "team": "reference", "version": 1},
+      "entity": "card",
+      "entity_version": 1,
+      "sources": [{"events": {"event_types": ["card.wallet.provision.requested"], "query": {"selects": {"card_ref": "data.card_ref"}}}}],
+      "aggregations": [
+        {
+          "operation": "OPERATION_COUNT",
+          "include_current": false,
+          "windows": [{"kind": "WINDOW_KIND_LAST", "length": 7, "unit": "TIME_UNIT_DAY", "name": "card_wal_cnt_7d"}]
+        }
+      ]
+    },
+    {
+      "meta_data": {"name": "customer_att123_e", "team": "reference", "version": 1},
+      "entity": "customer",
+      "entity_version": 1,
+      "sources": [
+        {
+          "events": {
+            "event_types": ["card.ecom.auth.requested", "card.pos.auth.requested", "card.atm.auth.requested"],
+            "query": {"selects": {"customer_id": "data.customer_id", "card_ref": "data.card_ref"}}
+          }
+        }
+      ],
+      "aggregations": [
+        {
+          "operation": "OPERATION_COUNT",
+          "include_current": true,
+          "windows": [
+            {"kind": "WINDOW_KIND_LAST", "length": 1, "unit": "TIME_UNIT_HOUR", "name": "customer_att_cnt_1h"},
+            {"kind": "WINDOW_KIND_LAST", "length": 24, "unit": "TIME_UNIT_HOUR", "name": "customer_att_cnt_24h"}
+          ]
+        },
+        {
+          "operation": "OPERATION_UNIQUE_COUNT",
+          "input_column": "card_ref",
+          "include_current": true,
+          "windows": [
+            {"kind": "WINDOW_KIND_LAST", "length": 24, "unit": "TIME_UNIT_HOUR", "name": "customer_att_ucard_24h"},
+            {"kind": "WINDOW_KIND_LAST", "length": 30, "unit": "TIME_UNIT_DAY", "name": "customer_att_ucard_30d"}
+          ]
+        }
+      ]
+    },
+    {
+      "meta_data": {"name": "customer_out_e", "team": "reference", "version": 1},
+      "entity": "customer",
+      "entity_version": 1,
+      "sources": [
+        {
+          "events": {
+            "event_types": ["card.auth.completed"],
+            "query": {"selects": {"customer_id": "data.customer_id", "billing_amount": "double(data.billing_amount)"}}
+          }
+        }
+      ],
+      "aggregations": [
+        {
+          "operation": "OPERATION_SUM",
+          "input_column": "billing_amount",
+          "include_current": false,
+          "scale": 2,
+          "where": "data.approved",
+          "windows": [
+            {"kind": "WINDOW_KIND_LAST", "length": 24, "unit": "TIME_UNIT_HOUR", "name": "customer_out_sum_24h"},
+            {"kind": "WINDOW_KIND_LAST", "length": 30, "unit": "TIME_UNIT_DAY", "name": "customer_out_sum_30d"}
+          ]
+        },
+        {
+          "operation": "OPERATION_COUNT",
+          "include_current": false,
+          "where": "!data.approved",
+          "windows": [{"kind": "WINDOW_KIND_LAST", "length": 24, "unit": "TIME_UNIT_HOUR", "name": "customer_out_decl_24h"}]
+        }
+      ]
+    },
+    {
+      "meta_data": {"name": "customer_lout_etl", "team": "reference", "version": 1},
+      "entity": "customer",
+      "entity_version": 1,
+      "sources": [{"events": {"event_types": ["digital.login.completed"], "query": {"selects": {"customer_id": "data.customer_id"}}}}],
+      "aggregations": [
+        {
+          "operation": "OPERATION_COUNT",
+          "include_current": false,
+          "where": "!data.success",
+          "windows": [
+            {"kind": "WINDOW_KIND_LAST", "length": 1, "unit": "TIME_UNIT_HOUR", "name": "customer_lout_fail_1h"},
+            {"kind": "WINDOW_KIND_LAST", "length": 24, "unit": "TIME_UNIT_HOUR", "name": "customer_lout_fail_24h"}
+          ]
+        }
+      ]
+    },
+    {
+      "meta_data": {"name": "customer_lout_l", "team": "reference", "version": 1},
+      "entity": "customer",
+      "entity_version": 1,
+      "sources": [{"events": {"event_types": ["digital.login.completed"], "query": {"selects": {"customer_id": "data.customer_id"}}}}],
+      "aggregations": [
+        {
+          "operation": "OPERATION_COUNT",
+          "include_current": false,
+          "where": "!data.success",
+          "windows": [
+            {"kind": "WINDOW_KIND_LAST", "length": 10, "unit": "TIME_UNIT_MINUTE", "name": "customer_lout_fail_10m"},
+            {"kind": "WINDOW_KIND_LAST", "length": 7, "unit": "TIME_UNIT_DAY", "name": "customer_lout_fail_7d"}
+          ]
+        },
+        {
+          "operation": "OPERATION_COUNT",
+          "include_current": false,
+          "where": "data.success",
+          "windows": [
+            {"kind": "WINDOW_KIND_LAST", "length": 24, "unit": "TIME_UNIT_HOUR", "name": "customer_lout_ok_24h"},
+            {"kind": "WINDOW_KIND_LAST", "length": 30, "unit": "TIME_UNIT_DAY", "name": "customer_lout_ok_30d"}
+          ]
+        }
+      ]
+    },
+    {
+      "meta_data": {"name": "customer_prf_et", "team": "reference", "version": 1},
+      "entity": "customer",
+      "entity_version": 1,
+      "sources": [{"events": {"event_types": ["digital.profile.changed"], "query": {"selects": {"customer_id": "data.customer_id"}}}}],
+      "aggregations": [
+        {
+          "operation": "OPERATION_COUNT",
+          "include_current": false,
+          "where": "data.action in [\"phone_change\", \"email_change\", \"address_change\"]",
+          "windows": [{"kind": "WINDOW_KIND_LAST", "length": 24, "unit": "TIME_UNIT_HOUR", "name": "customer_prf_contact_24h"}]
+        },
+        {
+          "operation": "OPERATION_COUNT",
+          "include_current": false,
+          "where": "data.action == \"device_bind\"",
+          "windows": [{"kind": "WINDOW_KIND_LAST", "length": 7, "unit": "TIME_UNIT_DAY", "name": "customer_prf_bind_7d"}]
+        }
+      ]
+    },
+    {
+      "meta_data": {"name": "customer_prf_etl", "team": "reference", "version": 1},
+      "entity": "customer",
+      "entity_version": 1,
+      "sources": [{"events": {"event_types": ["digital.profile.changed"], "query": {"selects": {"customer_id": "data.customer_id"}}}}],
+      "aggregations": [
+        {
+          "operation": "OPERATION_COUNT",
+          "include_current": false,
+          "where": "data.action in [\"phone_change\", \"email_change\", \"address_change\"]",
+          "windows": [{"kind": "WINDOW_KIND_LAST", "length": 7, "unit": "TIME_UNIT_DAY", "name": "customer_prf_contact_7d"}]
+        }
+      ]
+    },
+    {
+      "meta_data": {"name": "customer_prf_e", "team": "reference", "version": 1},
+      "entity": "customer",
+      "entity_version": 1,
+      "sources": [{"events": {"event_types": ["digital.profile.changed"], "query": {"selects": {"customer_id": "data.customer_id"}}}}],
+      "aggregations": [
+        {
+          "operation": "OPERATION_COUNT",
+          "include_current": false,
+          "where": "data.action in [\"phone_change\", \"email_change\", \"address_change\"]",
+          "windows": [{"kind": "WINDOW_KIND_LAST", "length": 30, "unit": "TIME_UNIT_DAY", "name": "customer_prf_contact_30d"}]
+        }
+      ]
+    },
+    {
+      "meta_data": {"name": "customer_rst_etl", "team": "reference", "version": 1},
+      "entity": "customer",
+      "entity_version": 1,
+      "sources": [{"events": {"event_types": ["digital.credential.reset.requested"], "query": {"selects": {"customer_id": "data.customer_id"}}}}],
+      "aggregations": [
+        {
+          "operation": "OPERATION_COUNT",
+          "include_current": false,
+          "windows": [
+            {"kind": "WINDOW_KIND_LAST", "length": 24, "unit": "TIME_UNIT_HOUR", "name": "customer_rst_cnt_24h"},
+            {"kind": "WINDOW_KIND_LAST", "length": 7, "unit": "TIME_UNIT_DAY", "name": "customer_rst_cnt_7d"}
+          ]
+        }
+      ]
+    },
+    {
+      "meta_data": {"name": "customer_ord_t", "team": "reference", "version": 1},
+      "entity": "customer",
+      "entity_version": 1,
+      "sources": [
+        {
+          "events": {
+            "event_types": ["payment.order.requested"],
+            "query": {"selects": {"customer_id": "data.customer_id", "beneficiary_ref": "data.beneficiary_ref"}}
+          }
+        }
+      ],
+      "aggregations": [
+        {
+          "operation": "OPERATION_COUNT",
+          "include_current": true,
+          "windows": [
+            {"kind": "WINDOW_KIND_LAST", "length": 10, "unit": "TIME_UNIT_MINUTE", "name": "customer_ord_cnt_10m"},
+            {"kind": "WINDOW_KIND_LAST", "length": 1, "unit": "TIME_UNIT_HOUR", "name": "customer_ord_cnt_1h"},
+            {"kind": "WINDOW_KIND_LAST", "length": 24, "unit": "TIME_UNIT_HOUR", "name": "customer_ord_cnt_24h"}
+          ]
+        },
+        {
+          "operation": "OPERATION_UNIQUE_COUNT",
+          "input_column": "beneficiary_ref",
+          "include_current": true,
+          "windows": [
+            {"kind": "WINDOW_KIND_LAST", "length": 24, "unit": "TIME_UNIT_HOUR", "name": "customer_ord_ubene_24h"},
+            {"kind": "WINDOW_KIND_LAST", "length": 30, "unit": "TIME_UNIT_DAY", "name": "customer_ord_ubene_30d"}
+          ]
+        },
+        {
+          "operation": "OPERATION_COUNT",
+          "include_current": true,
+          "where": "data.order_type == \"instant\" && double(data.amount) >= 1000.0",
+          "windows": [{"kind": "WINDOW_KIND_LAST", "length": 24, "unit": "TIME_UNIT_HOUR", "name": "customer_ord_inst_24h"}]
+        }
+      ]
+    },
+    {
+      "meta_data": {"name": "customer_ordc_t", "team": "reference", "version": 1},
+      "entity": "customer",
+      "entity_version": 1,
+      "sources": [
+        {
+          "events": {
+            "event_types": ["payment.order.completed"],
+            "query": {"selects": {"customer_id": "data.customer_id", "amount": "double(data.amount)"}}
+          }
+        }
+      ],
+      "aggregations": [
+        {
+          "operation": "OPERATION_SUM",
+          "input_column": "amount",
+          "include_current": false,
+          "scale": 2,
+          "where": "data.status == \"completed\"",
+          "windows": [
+            {"kind": "WINDOW_KIND_LAST", "length": 24, "unit": "TIME_UNIT_HOUR", "name": "customer_ordc_sum_24h"},
+            {"kind": "WINDOW_KIND_LAST", "length": 30, "unit": "TIME_UNIT_DAY", "name": "customer_ordc_sum_30d"},
+            {"kind": "WINDOW_KIND_THIS", "unit": "TIME_UNIT_DAY", "name": "customer_ordc_sum_td"},
+            {"kind": "WINDOW_KIND_THIS", "unit": "TIME_UNIT_MONTH", "name": "customer_ordc_sum_tm"}
+          ]
+        },
+        {
+          "operation": "OPERATION_AVERAGE",
+          "input_column": "amount",
+          "include_current": false,
+          "scale": 2,
+          "where": "data.status == \"completed\"",
+          "windows": [{"kind": "WINDOW_KIND_LAST", "length": 90, "unit": "TIME_UNIT_DAY", "name": "customer_ordc_avg_90d"}]
+        },
+        {
+          "operation": "OPERATION_VARIANCE",
+          "input_column": "amount",
+          "include_current": false,
+          "scale": 2,
+          "where": "data.status == \"completed\"",
+          "windows": [{"kind": "WINDOW_KIND_LAST", "length": 90, "unit": "TIME_UNIT_DAY", "name": "customer_ordc_var_90d"}]
+        }
+      ]
+    },
+    {
+      "meta_data": {"name": "customer_ben_t", "team": "reference", "version": 1},
+      "entity": "customer",
+      "entity_version": 1,
+      "sources": [{"events": {"event_types": ["digital.beneficiary.added"], "query": {"selects": {"customer_id": "data.customer_id"}}}}],
+      "aggregations": [
+        {
+          "operation": "OPERATION_COUNT",
+          "include_current": false,
+          "windows": [
+            {"kind": "WINDOW_KIND_LAST", "length": 24, "unit": "TIME_UNIT_HOUR", "name": "customer_ben_cnt_24h"},
+            {"kind": "WINDOW_KIND_LAST", "length": 7, "unit": "TIME_UNIT_DAY", "name": "customer_ben_cnt_7d"}
+          ]
+        }
+      ]
+    },
+    {
+      "meta_data": {"name": "customer_prf_t", "team": "reference", "version": 1},
+      "entity": "customer",
+      "entity_version": 1,
+      "sources": [{"events": {"event_types": ["digital.profile.changed"], "query": {"selects": {"customer_id": "data.customer_id"}}}}],
+      "aggregations": [
+        {
+          "operation": "OPERATION_COUNT",
+          "include_current": false,
+          "where": "data.action == \"limit_change\" && double(data.new_limit) > double(data.old_limit)",
+          "windows": [{"kind": "WINDOW_KIND_LAST", "length": 7, "unit": "TIME_UNIT_DAY", "name": "customer_prf_limitup_7d"}]
+        }
+      ]
+    },
+    {
+      "meta_data": {"name": "customer_otp_tl", "team": "reference", "version": 1},
+      "entity": "customer",
+      "entity_version": 1,
+      "sources": [{"events": {"event_types": ["digital.otp.completed"], "query": {"selects": {"customer_id": "data.customer_id"}}}}],
+      "aggregations": [
+        {
+          "operation": "OPERATION_COUNT",
+          "include_current": false,
+          "where": "data.stage == \"failed\"",
+          "windows": [{"kind": "WINDOW_KIND_LAST", "length": 1, "unit": "TIME_UNIT_HOUR", "name": "customer_otp_fail_1h"}]
+        }
+      ]
+    },
+    {
+      "meta_data": {"name": "customer_lreq_l", "team": "reference", "version": 1},
+      "entity": "customer",
+      "entity_version": 1,
+      "sources": [
+        {
+          "events": {
+            "event_types": ["digital.login.requested"],
+            "query": {
+              "selects": {"customer_id": "data.customer_id", "device_id": "data.device_id", "ip": "data.ip", "ip_country": "data.ip_country"}
+            }
+          }
+        }
+      ],
+      "aggregations": [
+        {
+          "operation": "OPERATION_COUNT",
+          "include_current": true,
+          "windows": [
+            {"kind": "WINDOW_KIND_LAST", "length": 1, "unit": "TIME_UNIT_MINUTE", "name": "customer_lreq_cnt_1m"},
+            {"kind": "WINDOW_KIND_LAST", "length": 10, "unit": "TIME_UNIT_MINUTE", "name": "customer_lreq_cnt_10m"},
+            {"kind": "WINDOW_KIND_LAST", "length": 1, "unit": "TIME_UNIT_HOUR", "name": "customer_lreq_cnt_1h"},
+            {"kind": "WINDOW_KIND_LAST", "length": 24, "unit": "TIME_UNIT_HOUR", "name": "customer_lreq_cnt_24h"},
+            {"kind": "WINDOW_KIND_LAST", "length": 30, "unit": "TIME_UNIT_DAY", "name": "customer_lreq_cnt_30d"}
+          ]
+        },
+        {
+          "operation": "OPERATION_UNIQUE_COUNT",
+          "input_column": "device_id",
+          "include_current": true,
+          "windows": [
+            {"kind": "WINDOW_KIND_LAST", "length": 24, "unit": "TIME_UNIT_HOUR", "name": "customer_lreq_udev_24h"},
+            {"kind": "WINDOW_KIND_LAST", "length": 30, "unit": "TIME_UNIT_DAY", "name": "customer_lreq_udev_30d"}
+          ]
+        },
+        {
+          "operation": "OPERATION_UNIQUE_COUNT",
+          "input_column": "ip",
+          "include_current": true,
+          "windows": [
+            {"kind": "WINDOW_KIND_LAST", "length": 1, "unit": "TIME_UNIT_HOUR", "name": "customer_lreq_uip_1h"},
+            {"kind": "WINDOW_KIND_LAST", "length": 24, "unit": "TIME_UNIT_HOUR", "name": "customer_lreq_uip_24h"}
+          ]
+        },
+        {
+          "operation": "OPERATION_UNIQUE_COUNT",
+          "input_column": "ip_country",
+          "include_current": true,
+          "windows": [
+            {"kind": "WINDOW_KIND_LAST", "length": 24, "unit": "TIME_UNIT_HOUR", "name": "customer_lreq_uipc_24h"},
+            {"kind": "WINDOW_KIND_LAST", "length": 30, "unit": "TIME_UNIT_DAY", "name": "customer_lreq_uipc_30d"}
+          ]
+        },
+        {
+          "operation": "OPERATION_COUNT",
+          "include_current": true,
+          "where": "data.local_hour < 6",
+          "windows": [{"kind": "WINDOW_KIND_LAST", "length": 30, "unit": "TIME_UNIT_DAY", "name": "customer_lreq_night_30d"}]
+        }
+      ]
+    },
+    {
+      "meta_data": {"name": "account_out_e", "team": "reference", "version": 1},
+      "entity": "account",
+      "entity_version": 1,
+      "sources": [
+        {
+          "events": {
+            "event_types": ["card.auth.completed"],
+            "query": {"selects": {"account_id": "data.account_id", "billing_amount": "double(data.billing_amount)"}}
+          }
+        }
+      ],
+      "aggregations": [
+        {
+          "operation": "OPERATION_SUM",
+          "input_column": "billing_amount",
+          "include_current": false,
+          "scale": 2,
+          "where": "data.approved",
+          "windows": [
+            {"kind": "WINDOW_KIND_THIS", "unit": "TIME_UNIT_DAY", "name": "account_out_sum_td"},
+            {"kind": "WINDOW_KIND_PREVIOUS", "unit": "TIME_UNIT_DAY", "name": "account_out_sum_pd"},
+            {"kind": "WINDOW_KIND_THIS", "unit": "TIME_UNIT_MONTH", "name": "account_out_sum_tm"},
+            {"kind": "WINDOW_KIND_PREVIOUS", "unit": "TIME_UNIT_MONTH", "name": "account_out_sum_pm"}
+          ]
+        }
+      ]
+    },
+    {
+      "meta_data": {"name": "account_ref_e", "team": "reference", "version": 1},
+      "entity": "account",
+      "entity_version": 1,
+      "sources": [
+        {
+          "events": {
+            "event_types": ["card.refund.posted"],
+            "query": {"selects": {"account_id": "data.account_id", "billing_amount": "double(data.billing_amount)"}}
+          }
+        }
+      ],
+      "aggregations": [
+        {
+          "operation": "OPERATION_SUM",
+          "input_column": "billing_amount",
+          "include_current": false,
+          "scale": 2,
+          "windows": [{"kind": "WINDOW_KIND_LAST", "length": 30, "unit": "TIME_UNIT_DAY", "name": "account_ref_sum_30d"}]
+        }
+      ]
+    },
+    {
+      "meta_data": {"name": "account_att123_e", "team": "reference", "version": 1},
+      "entity": "account",
+      "entity_version": 1,
+      "sources": [
+        {
+          "events": {
+            "event_types": ["card.ecom.auth.requested", "card.pos.auth.requested", "card.atm.auth.requested"],
+            "query": {"selects": {"account_id": "data.account_id"}}
+          }
+        }
+      ],
+      "aggregations": [
+        {
+          "operation": "OPERATION_COUNT",
+          "include_current": true,
+          "windows": [{"kind": "WINDOW_KIND_LAST", "length": 24, "unit": "TIME_UNIT_HOUR", "name": "account_att_cnt_24h"}]
+        }
+      ]
+    },
+    {
+      "meta_data": {"name": "account_ordc_t", "team": "reference", "version": 1},
+      "entity": "account",
+      "entity_version": 1,
+      "sources": [
+        {
+          "events": {
+            "event_types": ["payment.order.completed"],
+            "query": {"selects": {"account_id": "data.account_id", "amount": "double(data.amount)"}}
+          }
+        }
+      ],
+      "aggregations": [
+        {
+          "operation": "OPERATION_SUM",
+          "input_column": "amount",
+          "include_current": false,
+          "scale": 2,
+          "where": "data.status == \"completed\"",
+          "windows": [
+            {"kind": "WINDOW_KIND_THIS", "unit": "TIME_UNIT_DAY", "name": "account_ordc_sum_td"},
+            {"kind": "WINDOW_KIND_THIS", "unit": "TIME_UNIT_MONTH", "name": "account_ordc_sum_tm"}
+          ]
+        }
+      ]
+    },
+    {
+      "meta_data": {"name": "account_ord_t", "team": "reference", "version": 1},
+      "entity": "account",
+      "entity_version": 1,
+      "sources": [{"events": {"event_types": ["payment.order.requested"], "query": {"selects": {"account_id": "data.account_id"}}}}],
+      "aggregations": [
+        {
+          "operation": "OPERATION_COUNT",
+          "include_current": true,
+          "windows": [{"kind": "WINDOW_KIND_LAST", "length": 24, "unit": "TIME_UNIT_HOUR", "name": "account_ord_cnt_24h"}]
+        }
+      ]
+    },
+    {
+      "meta_data": {"name": "account_crd_t", "team": "reference", "version": 1},
+      "entity": "account",
+      "entity_version": 1,
+      "sources": [
+        {
+          "events": {
+            "event_types": ["payment.credit.received"],
+            "query": {"selects": {"account_id": "data.account_id", "amount": "double(data.amount)"}}
+          }
+        }
+      ],
+      "aggregations": [
+        {
+          "operation": "OPERATION_SUM",
+          "input_column": "amount",
+          "include_current": false,
+          "scale": 2,
+          "windows": [
+            {"kind": "WINDOW_KIND_LAST", "length": 24, "unit": "TIME_UNIT_HOUR", "name": "account_crd_sum_24h"},
+            {"kind": "WINDOW_KIND_LAST", "length": 7, "unit": "TIME_UNIT_DAY", "name": "account_crd_sum_7d"}
+          ]
+        }
+      ]
+    },
+    {
+      "meta_data": {"name": "device_att1_e", "team": "reference", "version": 1},
+      "entity": "device",
+      "entity_version": 1,
+      "sources": [
+        {
+          "events": {
+            "event_types": ["card.ecom.auth.requested"],
+            "query": {"selects": {"device_id": "data.device_id", "card_ref": "data.card_ref", "customer_id": "data.customer_id"}}
+          }
+        }
+      ],
+      "aggregations": [
+        {
+          "operation": "OPERATION_APPROX_UNIQUE_COUNT",
+          "input_column": "card_ref",
+          "include_current": true,
+          "windows": [
+            {"kind": "WINDOW_KIND_LAST", "length": 1, "unit": "TIME_UNIT_HOUR", "name": "device_att_ucard_1h"},
+            {"kind": "WINDOW_KIND_LAST", "length": 24, "unit": "TIME_UNIT_HOUR", "name": "device_att_ucard_24h"},
+            {"kind": "WINDOW_KIND_LAST", "length": 30, "unit": "TIME_UNIT_DAY", "name": "device_att_ucard_30d"}
+          ]
+        },
+        {
+          "operation": "OPERATION_APPROX_UNIQUE_COUNT",
+          "input_column": "customer_id",
+          "include_current": true,
+          "windows": [
+            {"kind": "WINDOW_KIND_LAST", "length": 24, "unit": "TIME_UNIT_HOUR", "name": "device_att_ucust_24h"},
+            {"kind": "WINDOW_KIND_LAST", "length": 30, "unit": "TIME_UNIT_DAY", "name": "device_att_ucust_30d"}
+          ]
+        },
+        {
+          "operation": "OPERATION_COUNT",
+          "include_current": true,
+          "windows": [
+            {"kind": "WINDOW_KIND_LAST", "length": 10, "unit": "TIME_UNIT_MINUTE", "name": "device_att_cnt_10m"},
+            {"kind": "WINDOW_KIND_LAST", "length": 1, "unit": "TIME_UNIT_HOUR", "name": "device_att_cnt_1h"}
+          ]
+        }
+      ]
+    },
+    {
+      "meta_data": {"name": "device_out_e", "team": "reference", "version": 1},
+      "entity": "device",
+      "entity_version": 1,
+      "sources": [{"events": {"event_types": ["card.auth.completed"], "query": {"selects": {"device_id": "data.device_id"}}}}],
+      "aggregations": [
+        {
+          "operation": "OPERATION_COUNT",
+          "include_current": false,
+          "where": "!data.approved",
+          "windows": [
+            {"kind": "WINDOW_KIND_LAST", "length": 1, "unit": "TIME_UNIT_HOUR", "name": "device_out_decl_1h"},
+            {"kind": "WINDOW_KIND_LAST", "length": 24, "unit": "TIME_UNIT_HOUR", "name": "device_out_decl_24h"}
+          ]
+        }
+      ]
+    },
+    {
+      "meta_data": {"name": "device_dsa_etl", "team": "reference", "version": 1},
+      "entity": "device",
+      "entity_version": 1,
+      "sources": [{"events": {"event_types": ["device.session.assessed"], "query": {"selects": {"device_id": "data.device_id"}}}}],
+      "aggregations": [
+        {
+          "operation": "OPERATION_COUNT",
+          "include_current": false,
+          "where": "data.emulator || data.rooted || data.hooking || data.remote_access || data.tampered",
+          "windows": [{"kind": "WINDOW_KIND_LAST", "length": 7, "unit": "TIME_UNIT_DAY", "name": "device_dsa_flag_7d"}]
+        }
+      ]
+    },
+    {
+      "meta_data": {"name": "device_dsa_el", "team": "reference", "version": 1},
+      "entity": "device",
+      "entity_version": 1,
+      "sources": [{"events": {"event_types": ["device.session.assessed"], "query": {"selects": {"device_id": "data.device_id", "ip": "data.ip"}}}}],
+      "aggregations": [
+        {
+          "operation": "OPERATION_APPROX_UNIQUE_COUNT",
+          "input_column": "ip",
+          "include_current": false,
+          "windows": [{"kind": "WINDOW_KIND_LAST", "length": 24, "unit": "TIME_UNIT_HOUR", "name": "device_dsa_uip_24h"}]
+        }
+      ]
+    },
+    {
+      "meta_data": {"name": "device_dsa_e", "team": "reference", "version": 1},
+      "entity": "device",
+      "entity_version": 1,
+      "sources": [
+        {
+          "events": {
+            "event_types": ["device.session.assessed"],
+            "query": {"selects": {"device_id": "data.device_id", "ip_country": "data.ip_country"}}
+          }
+        }
+      ],
+      "aggregations": [
+        {
+          "operation": "OPERATION_UNIQUE_COUNT",
+          "input_column": "ip_country",
+          "include_current": false,
+          "windows": [{"kind": "WINDOW_KIND_LAST", "length": 24, "unit": "TIME_UNIT_HOUR", "name": "device_dsa_uipc_24h"}]
+        }
+      ]
+    },
+    {
+      "meta_data": {"name": "device_lout_t", "team": "reference", "version": 1},
+      "entity": "device",
+      "entity_version": 1,
+      "sources": [
+        {
+          "events": {
+            "event_types": ["digital.login.completed"],
+            "query": {"selects": {"device_id": "data.device_id", "customer_id": "data.customer_id"}}
+          }
+        }
+      ],
+      "aggregations": [
+        {
+          "operation": "OPERATION_APPROX_UNIQUE_COUNT",
+          "input_column": "customer_id",
+          "include_current": false,
+          "where": "data.success",
+          "windows": [
+            {"kind": "WINDOW_KIND_LAST", "length": 24, "unit": "TIME_UNIT_HOUR", "name": "device_lout_ucust_24h"},
+            {"kind": "WINDOW_KIND_LAST", "length": 30, "unit": "TIME_UNIT_DAY", "name": "device_lout_ucust_30d"}
+          ]
+        }
+      ]
+    },
+    {
+      "meta_data": {"name": "device_lreq_l", "team": "reference", "version": 1},
+      "entity": "device",
+      "entity_version": 1,
+      "sources": [
+        {
+          "events": {
+            "event_types": ["digital.login.requested"],
+            "query": {"selects": {"device_id": "data.device_id", "customer_id": "data.customer_id"}}
+          }
+        }
+      ],
+      "aggregations": [
+        {
+          "operation": "OPERATION_APPROX_UNIQUE_COUNT",
+          "input_column": "customer_id",
+          "include_current": true,
+          "windows": [
+            {"kind": "WINDOW_KIND_LAST", "length": 1, "unit": "TIME_UNIT_HOUR", "name": "device_lreq_ucust_1h"},
+            {"kind": "WINDOW_KIND_LAST", "length": 24, "unit": "TIME_UNIT_HOUR", "name": "device_lreq_ucust_24h"},
+            {"kind": "WINDOW_KIND_LAST", "length": 30, "unit": "TIME_UNIT_DAY", "name": "device_lreq_ucust_30d"}
+          ]
+        }
+      ]
+    },
+    {
+      "meta_data": {"name": "device_lout_l", "team": "reference", "version": 1},
+      "entity": "device",
+      "entity_version": 1,
+      "sources": [{"events": {"event_types": ["digital.login.completed"], "query": {"selects": {"device_id": "data.device_id"}}}}],
+      "aggregations": [
+        {
+          "operation": "OPERATION_COUNT",
+          "include_current": false,
+          "where": "!data.success",
+          "windows": [
+            {"kind": "WINDOW_KIND_LAST", "length": 1, "unit": "TIME_UNIT_HOUR", "name": "device_lout_fail_1h"},
+            {"kind": "WINDOW_KIND_LAST", "length": 24, "unit": "TIME_UNIT_HOUR", "name": "device_lout_fail_24h"}
+          ]
+        }
+      ]
+    },
+    {
+      "meta_data": {"name": "ip_att1_e", "team": "reference", "version": 1},
+      "entity": "ip",
+      "entity_version": 1,
+      "sources": [
+        {
+          "events": {
+            "event_types": ["card.ecom.auth.requested"],
+            "query": {"selects": {"ip": "data.ip", "card_ref": "data.card_ref", "customer_id": "data.customer_id"}}
+          }
+        }
+      ],
+      "aggregations": [
+        {
+          "operation": "OPERATION_APPROX_UNIQUE_COUNT",
+          "input_column": "card_ref",
+          "include_current": true,
+          "windows": [
+            {"kind": "WINDOW_KIND_LAST", "length": 1, "unit": "TIME_UNIT_HOUR", "name": "ip_att_ucard_1h"},
+            {"kind": "WINDOW_KIND_LAST", "length": 24, "unit": "TIME_UNIT_HOUR", "name": "ip_att_ucard_24h"}
+          ]
+        },
+        {
+          "operation": "OPERATION_APPROX_UNIQUE_COUNT",
+          "input_column": "customer_id",
+          "include_current": true,
+          "windows": [{"kind": "WINDOW_KIND_LAST", "length": 24, "unit": "TIME_UNIT_HOUR", "name": "ip_att_ucust_24h"}]
+        },
+        {
+          "operation": "OPERATION_COUNT",
+          "include_current": true,
+          "windows": [
+            {"kind": "WINDOW_KIND_LAST", "length": 1, "unit": "TIME_UNIT_MINUTE", "name": "ip_att_cnt_1m"},
+            {"kind": "WINDOW_KIND_LAST", "length": 1, "unit": "TIME_UNIT_HOUR", "name": "ip_att_cnt_1h"}
+          ]
+        }
+      ]
+    },
+    {
+      "meta_data": {"name": "ip_out_e", "team": "reference", "version": 1},
+      "entity": "ip",
+      "entity_version": 1,
+      "sources": [{"events": {"event_types": ["card.auth.completed"], "query": {"selects": {"ip": "data.ip"}}}}],
+      "aggregations": [
+        {
+          "operation": "OPERATION_COUNT",
+          "include_current": false,
+          "where": "!data.approved",
+          "windows": [
+            {"kind": "WINDOW_KIND_LAST", "length": 1, "unit": "TIME_UNIT_HOUR", "name": "ip_out_decl_1h"},
+            {"kind": "WINDOW_KIND_LAST", "length": 24, "unit": "TIME_UNIT_HOUR", "name": "ip_out_decl_24h"}
+          ]
+        }
+      ]
+    },
+    {
+      "meta_data": {"name": "ip_lout_etl", "team": "reference", "version": 1},
+      "entity": "ip",
+      "entity_version": 1,
+      "sources": [{"events": {"event_types": ["digital.login.completed"], "query": {"selects": {"ip": "data.ip"}}}}],
+      "aggregations": [
+        {
+          "operation": "OPERATION_COUNT",
+          "include_current": false,
+          "where": "!data.success",
+          "windows": [{"kind": "WINDOW_KIND_LAST", "length": 1, "unit": "TIME_UNIT_HOUR", "name": "ip_lout_fail_1h"}]
+        }
+      ]
+    },
+    {
+      "meta_data": {"name": "ip_lout_l", "team": "reference", "version": 1},
+      "entity": "ip",
+      "entity_version": 1,
+      "sources": [{"events": {"event_types": ["digital.login.completed"], "query": {"selects": {"ip": "data.ip"}}}}],
+      "aggregations": [
+        {
+          "operation": "OPERATION_COUNT",
+          "include_current": false,
+          "where": "!data.success",
+          "windows": [
+            {"kind": "WINDOW_KIND_LAST", "length": 1, "unit": "TIME_UNIT_MINUTE", "name": "ip_lout_fail_1m"},
+            {"kind": "WINDOW_KIND_LAST", "length": 24, "unit": "TIME_UNIT_HOUR", "name": "ip_lout_fail_24h"}
+          ]
+        }
+      ]
+    },
+    {
+      "meta_data": {"name": "ip_lout_t", "team": "reference", "version": 1},
+      "entity": "ip",
+      "entity_version": 1,
+      "sources": [{"events": {"event_types": ["digital.login.completed"], "query": {"selects": {"ip": "data.ip", "customer_id": "data.customer_id"}}}}],
+      "aggregations": [
+        {
+          "operation": "OPERATION_APPROX_UNIQUE_COUNT",
+          "input_column": "customer_id",
+          "include_current": false,
+          "where": "data.success",
+          "windows": [
+            {"kind": "WINDOW_KIND_LAST", "length": 1, "unit": "TIME_UNIT_HOUR", "name": "ip_lout_ucust_1h"},
+            {"kind": "WINDOW_KIND_LAST", "length": 24, "unit": "TIME_UNIT_HOUR", "name": "ip_lout_ucust_24h"}
+          ]
+        }
+      ]
+    },
+    {
+      "meta_data": {"name": "ip_lreq_l", "team": "reference", "version": 1},
+      "entity": "ip",
+      "entity_version": 1,
+      "sources": [
+        {
+          "events": {
+            "event_types": ["digital.login.requested"],
+            "query": {"selects": {"ip": "data.ip", "customer_id": "data.customer_id", "device_id": "data.device_id"}}
+          }
+        }
+      ],
+      "aggregations": [
+        {
+          "operation": "OPERATION_COUNT",
+          "include_current": true,
+          "windows": [
+            {"kind": "WINDOW_KIND_LAST", "length": 1, "unit": "TIME_UNIT_MINUTE", "name": "ip_lreq_cnt_1m"},
+            {"kind": "WINDOW_KIND_LAST", "length": 1, "unit": "TIME_UNIT_HOUR", "name": "ip_lreq_cnt_1h"}
+          ]
+        },
+        {
+          "operation": "OPERATION_APPROX_UNIQUE_COUNT",
+          "input_column": "customer_id",
+          "include_current": true,
+          "windows": [
+            {"kind": "WINDOW_KIND_LAST", "length": 1, "unit": "TIME_UNIT_HOUR", "name": "ip_lreq_ucust_1h"},
+            {"kind": "WINDOW_KIND_LAST", "length": 24, "unit": "TIME_UNIT_HOUR", "name": "ip_lreq_ucust_24h"}
+          ]
+        },
+        {
+          "operation": "OPERATION_APPROX_UNIQUE_COUNT",
+          "input_column": "device_id",
+          "include_current": true,
+          "windows": [{"kind": "WINDOW_KIND_LAST", "length": 24, "unit": "TIME_UNIT_HOUR", "name": "ip_lreq_udev_24h"}]
+        }
+      ]
+    },
+    {
+      "meta_data": {"name": "merchant_att12_e", "team": "reference", "version": 1},
+      "entity": "merchant",
+      "entity_version": 1,
+      "sources": [
+        {
+          "events": {
+            "event_types": ["card.ecom.auth.requested", "card.pos.auth.requested"],
+            "query": {"selects": {"merchant_id": "data.merchant_id", "card_ref": "data.card_ref"}}
+          }
+        }
+      ],
+      "aggregations": [
+        {
+          "operation": "OPERATION_COUNT",
+          "include_current": true,
+          "windows": [
+            {"kind": "WINDOW_KIND_LAST", "length": 1, "unit": "TIME_UNIT_MINUTE", "name": "merchant_att_cnt_1m"},
+            {"kind": "WINDOW_KIND_LAST", "length": 1, "unit": "TIME_UNIT_HOUR", "name": "merchant_att_cnt_1h"},
+            {"kind": "WINDOW_KIND_LAST", "length": 24, "unit": "TIME_UNIT_HOUR", "name": "merchant_att_cnt_24h"},
+            {"kind": "WINDOW_KIND_LAST", "length": 30, "unit": "TIME_UNIT_DAY", "name": "merchant_att_cnt_30d"},
+            {"kind": "WINDOW_KIND_THIS", "unit": "TIME_UNIT_HOUR", "name": "merchant_att_cnt_th"},
+            {"kind": "WINDOW_KIND_PREVIOUS", "unit": "TIME_UNIT_HOUR", "name": "merchant_att_cnt_ph"}
+          ]
+        },
+        {
+          "operation": "OPERATION_COUNT",
+          "include_current": true,
+          "where": "double(data.billing_amount) < 2.0",
+          "windows": [{"kind": "WINDOW_KIND_LAST", "length": 1, "unit": "TIME_UNIT_HOUR", "name": "merchant_att_test_1h"}]
+        },
+        {
+          "operation": "OPERATION_APPROX_UNIQUE_COUNT",
+          "input_column": "card_ref",
+          "include_current": true,
+          "windows": [
+            {"kind": "WINDOW_KIND_LAST", "length": 1, "unit": "TIME_UNIT_HOUR", "name": "merchant_att_ucard_1h"},
+            {"kind": "WINDOW_KIND_LAST", "length": 24, "unit": "TIME_UNIT_HOUR", "name": "merchant_att_ucard_24h"}
+          ]
+        }
+      ]
+    },
+    {
+      "meta_data": {"name": "merchant_out_e", "team": "reference", "version": 1},
+      "entity": "merchant",
+      "entity_version": 1,
+      "sources": [{"events": {"event_types": ["card.auth.completed"], "query": {"selects": {"merchant_id": "data.merchant_id"}}}}],
+      "aggregations": [
+        {
+          "operation": "OPERATION_COUNT",
+          "include_current": false,
+          "where": "!data.approved",
+          "windows": [
+            {"kind": "WINDOW_KIND_LAST", "length": 1, "unit": "TIME_UNIT_HOUR", "name": "merchant_out_decl_1h"},
+            {"kind": "WINDOW_KIND_THIS", "unit": "TIME_UNIT_MINUTE", "name": "merchant_out_decl_tmi"},
+            {"kind": "WINDOW_KIND_PREVIOUS", "unit": "TIME_UNIT_MINUTE", "name": "merchant_out_decl_pmi"}
+          ]
+        },
+        {
+          "operation": "OPERATION_COUNT",
+          "include_current": false,
+          "where": "data.approved",
+          "windows": [
+            {"kind": "WINDOW_KIND_LAST", "length": 30, "unit": "TIME_UNIT_DAY", "name": "merchant_out_appr_30d"},
+            {"kind": "WINDOW_KIND_LAST", "length": 365, "unit": "TIME_UNIT_DAY", "name": "merchant_out_appr_365d"}
+          ]
+        }
+      ]
+    },
+    {
+      "meta_data": {"name": "contact_att1_e", "team": "reference", "version": 1},
+      "entity": "contact",
+      "entity_version": 1,
+      "sources": [
+        {
+          "events": {
+            "event_types": ["card.ecom.auth.requested"],
+            "query": {"selects": {"contact_hash": "data.email_hash", "card_ref": "data.card_ref"}}
+          }
+        }
+      ],
+      "aggregations": [
+        {
+          "operation": "OPERATION_UNIQUE_COUNT",
+          "input_column": "card_ref",
+          "include_current": true,
+          "windows": [
+            {"kind": "WINDOW_KIND_LAST", "length": 24, "unit": "TIME_UNIT_HOUR", "name": "contact_att_ucard_24h"},
+            {"kind": "WINDOW_KIND_LAST", "length": 30, "unit": "TIME_UNIT_DAY", "name": "contact_att_ucard_30d"}
+          ]
+        },
+        {
+          "operation": "OPERATION_COUNT",
+          "include_current": true,
+          "windows": [{"kind": "WINDOW_KIND_LAST", "length": 1, "unit": "TIME_UNIT_HOUR", "name": "contact_att_cnt_1h"}]
+        }
+      ]
+    },
+    {
+      "meta_data": {"name": "contact_prf_e", "team": "reference", "version": 1},
+      "entity": "contact",
+      "entity_version": 1,
+      "sources": [
+        {
+          "events": {
+            "event_types": ["digital.profile.changed"],
+            "query": {"selects": {"contact_hash": "data.new_contact_hash", "customer_id": "data.customer_id"}}
+          }
+        }
+      ],
+      "aggregations": [
+        {
+          "operation": "OPERATION_UNIQUE_COUNT",
+          "input_column": "customer_id",
+          "include_current": false,
+          "where": "data.action == \"email_change\"",
+          "windows": [{"kind": "WINDOW_KIND_LAST", "length": 30, "unit": "TIME_UNIT_DAY", "name": "contact_prf_ucust_30d"}]
+        }
+      ]
+    },
+    {
+      "meta_data": {"name": "beneficiary_ord_t", "team": "reference", "version": 1},
+      "entity": "beneficiary",
+      "entity_version": 1,
+      "sources": [
+        {
+          "events": {
+            "event_types": ["payment.order.requested"],
+            "query": {"selects": {"beneficiary_ref": "data.beneficiary_ref", "customer_id": "data.customer_id"}}
+          }
+        }
+      ],
+      "aggregations": [
+        {
+          "operation": "OPERATION_APPROX_UNIQUE_COUNT",
+          "input_column": "customer_id",
+          "include_current": true,
+          "windows": [
+            {"kind": "WINDOW_KIND_LAST", "length": 24, "unit": "TIME_UNIT_HOUR", "name": "beneficiary_ord_ucust_24h"},
+            {"kind": "WINDOW_KIND_LAST", "length": 7, "unit": "TIME_UNIT_DAY", "name": "beneficiary_ord_ucust_7d"},
+            {"kind": "WINDOW_KIND_LAST", "length": 30, "unit": "TIME_UNIT_DAY", "name": "beneficiary_ord_ucust_30d"}
+          ]
+        },
+        {
+          "operation": "OPERATION_COUNT",
+          "include_current": true,
+          "windows": [{"kind": "WINDOW_KIND_LAST", "length": 1, "unit": "TIME_UNIT_HOUR", "name": "beneficiary_ord_cnt_1h"}]
+        }
+      ]
+    },
+    {
+      "meta_data": {"name": "beneficiary_ordc_t", "team": "reference", "version": 1},
+      "entity": "beneficiary",
+      "entity_version": 1,
+      "sources": [
+        {
+          "events": {
+            "event_types": ["payment.order.completed"],
+            "query": {"selects": {"beneficiary_ref": "data.beneficiary_ref", "amount": "double(data.amount)"}}
+          }
+        }
+      ],
+      "aggregations": [
+        {
+          "operation": "OPERATION_SUM",
+          "input_column": "amount",
+          "include_current": false,
+          "scale": 2,
+          "where": "data.status == \"completed\"",
+          "windows": [{"kind": "WINDOW_KIND_LAST", "length": 24, "unit": "TIME_UNIT_HOUR", "name": "beneficiary_ordc_sum_24h"}]
+        }
+      ]
+    },
+    {
+      "meta_data": {"name": "card_x_merchant_att12_e", "team": "reference", "version": 1},
+      "entity": "card_x_merchant",
+      "entity_version": 1,
+      "sources": [
+        {
+          "events": {
+            "event_types": ["card.ecom.auth.requested", "card.pos.auth.requested"],
+            "query": {"selects": {"card_ref": "data.card_ref", "merchant_id": "data.merchant_id"}}
+          }
+        }
+      ],
+      "aggregations": [
+        {
+          "operation": "OPERATION_COUNT",
+          "include_current": true,
+          "windows": [
+            {"kind": "WINDOW_KIND_LAST", "length": 10, "unit": "TIME_UNIT_MINUTE", "name": "card_x_merchant_att_cnt_10m"},
+            {"kind": "WINDOW_KIND_LAST", "length": 24, "unit": "TIME_UNIT_HOUR", "name": "card_x_merchant_att_cnt_24h"}
+          ]
+        }
+      ]
+    },
+    {
+      "meta_data": {"name": "card_x_merchant_out_e", "team": "reference", "version": 1},
+      "entity": "card_x_merchant",
+      "entity_version": 1,
+      "sources": [
+        {
+          "events": {
+            "event_types": ["card.auth.completed"],
+            "query": {"selects": {"card_ref": "data.card_ref", "merchant_id": "data.merchant_id", "billing_amount": "double(data.billing_amount)"}}
+          }
+        }
+      ],
+      "aggregations": [
+        {
+          "operation": "OPERATION_COUNT",
+          "include_current": false,
+          "where": "data.approved",
+          "windows": [{"kind": "WINDOW_KIND_LAST", "length": 365, "unit": "TIME_UNIT_DAY", "name": "card_x_merchant_out_appr_365d"}]
+        },
+        {
+          "operation": "OPERATION_SUM",
+          "input_column": "billing_amount",
+          "include_current": false,
+          "scale": 2,
+          "where": "data.approved",
+          "windows": [{"kind": "WINDOW_KIND_LAST", "length": 30, "unit": "TIME_UNIT_DAY", "name": "card_x_merchant_out_sum_30d"}]
+        },
+        {
+          "operation": "OPERATION_COUNT",
+          "include_current": false,
+          "where": "!data.approved",
+          "windows": [{"kind": "WINDOW_KIND_LAST", "length": 1, "unit": "TIME_UNIT_HOUR", "name": "card_x_merchant_out_decl_1h"}]
+        }
+      ]
+    },
+    {
+      "meta_data": {"name": "card_x_mcc_out_e", "team": "reference", "version": 1},
+      "entity": "card_x_mcc",
+      "entity_version": 1,
+      "sources": [
+        {
+          "events": {
+            "event_types": ["card.auth.completed"],
+            "query": {"selects": {"card_ref": "data.card_ref", "mcc": "data.mcc", "billing_amount": "double(data.billing_amount)"}}
+          }
+        }
+      ],
+      "aggregations": [
+        {
+          "operation": "OPERATION_COUNT",
+          "include_current": false,
+          "where": "data.approved",
+          "windows": [{"kind": "WINDOW_KIND_LAST", "length": 90, "unit": "TIME_UNIT_DAY", "name": "card_x_mcc_out_appr_90d"}]
+        },
+        {
+          "operation": "OPERATION_SUM",
+          "input_column": "billing_amount",
+          "include_current": false,
+          "scale": 2,
+          "where": "data.approved",
+          "windows": [{"kind": "WINDOW_KIND_LAST", "length": 30, "unit": "TIME_UNIT_DAY", "name": "card_x_mcc_out_sum_30d"}]
+        }
+      ]
+    },
+    {
+      "meta_data": {"name": "card_x_merchant_country_out_e", "team": "reference", "version": 1},
+      "entity": "card_x_merchant_country",
+      "entity_version": 1,
+      "sources": [
+        {
+          "events": {
+            "event_types": ["card.auth.completed"],
+            "query": {"selects": {"card_ref": "data.card_ref", "merchant_country": "data.merchant_country"}}
+          }
+        }
+      ],
+      "aggregations": [
+        {
+          "operation": "OPERATION_COUNT",
+          "include_current": false,
+          "where": "data.approved",
+          "windows": [{"kind": "WINDOW_KIND_LAST", "length": 365, "unit": "TIME_UNIT_DAY", "name": "card_x_merchant_country_out_appr_365d"}]
+        }
+      ]
+    },
+    {
+      "meta_data": {"name": "card_x_merchant_country_att12_e", "team": "reference", "version": 1},
+      "entity": "card_x_merchant_country",
+      "entity_version": 1,
+      "sources": [
+        {
+          "events": {
+            "event_types": ["card.ecom.auth.requested", "card.pos.auth.requested"],
+            "query": {"selects": {"card_ref": "data.card_ref", "merchant_country": "data.merchant_country"}}
+          }
+        }
+      ],
+      "aggregations": [
+        {
+          "operation": "OPERATION_COUNT",
+          "include_current": true,
+          "windows": [{"kind": "WINDOW_KIND_LAST", "length": 24, "unit": "TIME_UNIT_HOUR", "name": "card_x_merchant_country_att_cnt_24h"}]
+        }
+      ]
+    },
+    {
+      "meta_data": {"name": "card_x_device_out_e", "team": "reference", "version": 1},
+      "entity": "card_x_device",
+      "entity_version": 1,
+      "sources": [
+        {
+          "events": {"event_types": ["card.auth.completed"], "query": {"selects": {"card_ref": "data.card_ref", "device_id": "data.device_id"}}}
+        }
+      ],
+      "aggregations": [
+        {
+          "operation": "OPERATION_COUNT",
+          "include_current": false,
+          "where": "data.approved",
+          "windows": [{"kind": "WINDOW_KIND_LAST", "length": 365, "unit": "TIME_UNIT_DAY", "name": "card_x_device_out_appr_365d"}]
+        }
+      ]
+    },
+    {
+      "meta_data": {"name": "card_x_device_att1_e", "team": "reference", "version": 1},
+      "entity": "card_x_device",
+      "entity_version": 1,
+      "sources": [
+        {
+          "events": {"event_types": ["card.ecom.auth.requested"], "query": {"selects": {"card_ref": "data.card_ref", "device_id": "data.device_id"}}}
+        }
+      ],
+      "aggregations": [
+        {
+          "operation": "OPERATION_COUNT",
+          "include_current": true,
+          "windows": [{"kind": "WINDOW_KIND_LAST", "length": 1, "unit": "TIME_UNIT_HOUR", "name": "card_x_device_att_cnt_1h"}]
+        }
+      ]
+    },
+    {
+      "meta_data": {"name": "card_x_ip_att1_e", "team": "reference", "version": 1},
+      "entity": "card_x_ip",
+      "entity_version": 1,
+      "sources": [{"events": {"event_types": ["card.ecom.auth.requested"], "query": {"selects": {"card_ref": "data.card_ref", "ip": "data.ip"}}}}],
+      "aggregations": [
+        {
+          "operation": "OPERATION_COUNT",
+          "include_current": true,
+          "windows": [{"kind": "WINDOW_KIND_LAST", "length": 1, "unit": "TIME_UNIT_HOUR", "name": "card_x_ip_att_cnt_1h"}]
+        }
+      ]
+    },
+    {
+      "meta_data": {"name": "card_x_ip_out_e", "team": "reference", "version": 1},
+      "entity": "card_x_ip",
+      "entity_version": 1,
+      "sources": [{"events": {"event_types": ["card.auth.completed"], "query": {"selects": {"card_ref": "data.card_ref", "ip": "data.ip"}}}}],
+      "aggregations": [
+        {
+          "operation": "OPERATION_COUNT",
+          "include_current": false,
+          "where": "data.approved",
+          "windows": [{"kind": "WINDOW_KIND_LAST", "length": 90, "unit": "TIME_UNIT_DAY", "name": "card_x_ip_out_appr_90d"}]
+        }
+      ]
+    },
+    {
+      "meta_data": {"name": "customer_x_merchant_out_e", "team": "reference", "version": 1},
+      "entity": "customer_x_merchant",
+      "entity_version": 1,
+      "sources": [
+        {
+          "events": {
+            "event_types": ["card.auth.completed"],
+            "query": {
+              "selects": {"customer_id": "data.customer_id", "merchant_id": "data.merchant_id", "billing_amount": "double(data.billing_amount)"}
+            }
+          }
+        }
+      ],
+      "aggregations": [
+        {
+          "operation": "OPERATION_COUNT",
+          "include_current": false,
+          "where": "data.approved",
+          "windows": [{"kind": "WINDOW_KIND_LAST", "length": 365, "unit": "TIME_UNIT_DAY", "name": "customer_x_merchant_out_appr_365d"}]
+        },
+        {
+          "operation": "OPERATION_SUM",
+          "input_column": "billing_amount",
+          "include_current": false,
+          "scale": 2,
+          "where": "data.approved",
+          "windows": [{"kind": "WINDOW_KIND_LAST", "length": 90, "unit": "TIME_UNIT_DAY", "name": "customer_x_merchant_out_sum_90d"}]
+        }
+      ]
+    },
+    {
+      "meta_data": {"name": "customer_x_device_lout_etl", "team": "reference", "version": 1},
+      "entity": "customer_x_device",
+      "entity_version": 1,
+      "sources": [
+        {
+          "events": {
+            "event_types": ["digital.login.completed"],
+            "query": {"selects": {"customer_id": "data.customer_id", "device_id": "data.device_id"}}
+          }
+        }
+      ],
+      "aggregations": [
+        {
+          "operation": "OPERATION_COUNT",
+          "include_current": false,
+          "where": "data.success",
+          "windows": [{"kind": "WINDOW_KIND_LAST", "length": 90, "unit": "TIME_UNIT_DAY", "name": "customer_x_device_lout_ok_90d"}]
+        }
+      ]
+    },
+    {
+      "meta_data": {"name": "customer_x_device_lout_l", "team": "reference", "version": 1},
+      "entity": "customer_x_device",
+      "entity_version": 1,
+      "sources": [
+        {
+          "events": {
+            "event_types": ["digital.login.completed"],
+            "query": {"selects": {"customer_id": "data.customer_id", "device_id": "data.device_id"}}
+          }
+        }
+      ],
+      "aggregations": [
+        {
+          "operation": "OPERATION_COUNT",
+          "include_current": false,
+          "where": "data.success",
+          "windows": [{"kind": "WINDOW_KIND_LAST", "length": 365, "unit": "TIME_UNIT_DAY", "name": "customer_x_device_lout_ok_365d"}]
+        },
+        {
+          "operation": "OPERATION_COUNT",
+          "include_current": false,
+          "where": "!data.success",
+          "windows": [{"kind": "WINDOW_KIND_LAST", "length": 24, "unit": "TIME_UNIT_HOUR", "name": "customer_x_device_lout_fail_24h"}]
+        }
+      ]
+    },
+    {
+      "meta_data": {"name": "customer_x_device_out_e", "team": "reference", "version": 1},
+      "entity": "customer_x_device",
+      "entity_version": 1,
+      "sources": [
+        {
+          "events": {"event_types": ["card.auth.completed"], "query": {"selects": {"customer_id": "data.customer_id", "device_id": "data.device_id"}}}
+        }
+      ],
+      "aggregations": [
+        {
+          "operation": "OPERATION_COUNT",
+          "include_current": false,
+          "where": "data.approved",
+          "windows": [{"kind": "WINDOW_KIND_LAST", "length": 365, "unit": "TIME_UNIT_DAY", "name": "customer_x_device_out_appr_365d"}]
+        }
+      ]
+    },
+    {
+      "meta_data": {"name": "customer_x_ip_lout_etl", "team": "reference", "version": 1},
+      "entity": "customer_x_ip",
+      "entity_version": 1,
+      "sources": [{"events": {"event_types": ["digital.login.completed"], "query": {"selects": {"customer_id": "data.customer_id", "ip": "data.ip"}}}}],
+      "aggregations": [
+        {
+          "operation": "OPERATION_COUNT",
+          "include_current": false,
+          "where": "data.success",
+          "windows": [{"kind": "WINDOW_KIND_LAST", "length": 30, "unit": "TIME_UNIT_DAY", "name": "customer_x_ip_lout_ok_30d"}]
+        }
+      ]
+    },
+    {
+      "meta_data": {"name": "customer_x_ip_att1_e", "team": "reference", "version": 1},
+      "entity": "customer_x_ip",
+      "entity_version": 1,
+      "sources": [
+        {
+          "events": {"event_types": ["card.ecom.auth.requested"], "query": {"selects": {"customer_id": "data.customer_id", "ip": "data.ip"}}}
+        }
+      ],
+      "aggregations": [
+        {
+          "operation": "OPERATION_COUNT",
+          "include_current": true,
+          "windows": [{"kind": "WINDOW_KIND_LAST", "length": 24, "unit": "TIME_UNIT_HOUR", "name": "customer_x_ip_att_cnt_24h"}]
+        }
+      ]
+    },
+    {
+      "meta_data": {"name": "customer_x_ip_country_lout_etl", "team": "reference", "version": 1},
+      "entity": "customer_x_ip_country",
+      "entity_version": 1,
+      "sources": [
+        {
+          "events": {
+            "event_types": ["digital.login.completed"],
+            "query": {"selects": {"customer_id": "data.customer_id", "ip_country": "data.ip_country"}}
+          }
+        }
+      ],
+      "aggregations": [
+        {
+          "operation": "OPERATION_COUNT",
+          "include_current": false,
+          "where": "data.success",
+          "windows": [{"kind": "WINDOW_KIND_LAST", "length": 365, "unit": "TIME_UNIT_DAY", "name": "customer_x_ip_country_lout_ok_365d"}]
+        }
+      ]
+    },
+    {
+      "meta_data": {"name": "customer_x_ip_country_out_e", "team": "reference", "version": 1},
+      "entity": "customer_x_ip_country",
+      "entity_version": 1,
+      "sources": [
+        {
+          "events": {
+            "event_types": ["card.auth.completed"],
+            "query": {"selects": {"customer_id": "data.customer_id", "ip_country": "data.ip_country"}}
+          }
+        }
+      ],
+      "aggregations": [
+        {
+          "operation": "OPERATION_COUNT",
+          "include_current": false,
+          "where": "data.approved",
+          "windows": [{"kind": "WINDOW_KIND_LAST", "length": 365, "unit": "TIME_UNIT_DAY", "name": "customer_x_ip_country_out_appr_365d"}]
+        }
+      ]
+    },
+    {
+      "meta_data": {"name": "customer_x_ip_asn_lout_l", "team": "reference", "version": 1},
+      "entity": "customer_x_ip_asn",
+      "entity_version": 1,
+      "sources": [
+        {
+          "events": {"event_types": ["digital.login.completed"], "query": {"selects": {"customer_id": "data.customer_id", "ip_asn": "data.ip_asn"}}}
+        }
+      ],
+      "aggregations": [
+        {
+          "operation": "OPERATION_COUNT",
+          "include_current": false,
+          "where": "data.success",
+          "windows": [{"kind": "WINDOW_KIND_LAST", "length": 90, "unit": "TIME_UNIT_DAY", "name": "customer_x_ip_asn_lout_ok_90d"}]
+        }
+      ]
+    },
+    {
+      "meta_data": {"name": "customer_x_beneficiary_ordc_t", "team": "reference", "version": 1},
+      "entity": "customer_x_beneficiary",
+      "entity_version": 1,
+      "sources": [
+        {
+          "events": {
+            "event_types": ["payment.order.completed"],
+            "query": {"selects": {"customer_id": "data.customer_id", "beneficiary_ref": "data.beneficiary_ref", "amount": "double(data.amount)"}}
+          }
+        }
+      ],
+      "aggregations": [
+        {
+          "operation": "OPERATION_COUNT",
+          "include_current": false,
+          "where": "data.status == \"completed\"",
+          "windows": [{"kind": "WINDOW_KIND_LAST", "length": 365, "unit": "TIME_UNIT_DAY", "name": "customer_x_beneficiary_ordc_cnt_365d"}]
+        },
+        {
+          "operation": "OPERATION_SUM",
+          "input_column": "amount",
+          "include_current": false,
+          "scale": 2,
+          "where": "data.status == \"completed\"",
+          "windows": [{"kind": "WINDOW_KIND_LAST", "length": 365, "unit": "TIME_UNIT_DAY", "name": "customer_x_beneficiary_ordc_sum_365d"}]
+        }
+      ]
+    },
+    {
+      "meta_data": {"name": "customer_x_beneficiary_ben_t", "team": "reference", "version": 1},
+      "entity": "customer_x_beneficiary",
+      "entity_version": 1,
+      "sources": [
+        {
+          "events": {
+            "event_types": ["digital.beneficiary.added"],
+            "query": {"selects": {"customer_id": "data.customer_id", "beneficiary_ref": "data.beneficiary_ref"}}
+          }
+        }
+      ],
+      "aggregations": [
+        {
+          "operation": "OPERATION_COUNT",
+          "include_current": false,
+          "windows": [{"kind": "WINDOW_KIND_LAST", "length": 24, "unit": "TIME_UNIT_HOUR", "name": "customer_x_beneficiary_ben_cnt_24h"}]
+        }
+      ]
+    },
+    {
+      "meta_data": {"name": "customer_x_beneficiary_bank_ordc_t", "team": "reference", "version": 1},
+      "entity": "customer_x_beneficiary_bank",
+      "entity_version": 1,
+      "sources": [
+        {
+          "events": {
+            "event_types": ["payment.order.completed"],
+            "query": {"selects": {"customer_id": "data.customer_id", "beneficiary_bank": "data.beneficiary_bank"}}
+          }
+        }
+      ],
+      "aggregations": [
+        {
+          "operation": "OPERATION_COUNT",
+          "include_current": false,
+          "where": "data.status == \"completed\"",
+          "windows": [{"kind": "WINDOW_KIND_LAST", "length": 365, "unit": "TIME_UNIT_DAY", "name": "customer_x_beneficiary_bank_ordc_cnt_365d"}]
+        }
+      ]
+    },
+    {
+      "meta_data": {"name": "account_x_beneficiary_ordc_t", "team": "reference", "version": 1},
+      "entity": "account_x_beneficiary",
+      "entity_version": 1,
+      "sources": [
+        {
+          "events": {
+            "event_types": ["payment.order.completed"],
+            "query": {"selects": {"account_id": "data.account_id", "beneficiary_ref": "data.beneficiary_ref"}}
+          }
+        }
+      ],
+      "aggregations": [
+        {
+          "operation": "OPERATION_COUNT",
+          "include_current": false,
+          "where": "data.status == \"completed\"",
+          "windows": [{"kind": "WINDOW_KIND_LAST", "length": 365, "unit": "TIME_UNIT_DAY", "name": "account_x_beneficiary_ordc_cnt_365d"}]
+        }
+      ]
+    },
+    {
+      "meta_data": {"name": "device_x_merchant_att1_e", "team": "reference", "version": 1},
+      "entity": "device_x_merchant",
+      "entity_version": 1,
+      "sources": [
+        {
+          "events": {
+            "event_types": ["card.ecom.auth.requested"],
+            "query": {"selects": {"device_id": "data.device_id", "merchant_id": "data.merchant_id", "card_ref": "data.card_ref"}}
+          }
+        }
+      ],
+      "aggregations": [
+        {
+          "operation": "OPERATION_COUNT",
+          "include_current": true,
+          "windows": [{"kind": "WINDOW_KIND_LAST", "length": 1, "unit": "TIME_UNIT_HOUR", "name": "device_x_merchant_att_cnt_1h"}]
+        },
+        {
+          "operation": "OPERATION_APPROX_UNIQUE_COUNT",
+          "input_column": "card_ref",
+          "include_current": true,
+          "windows": [{"kind": "WINDOW_KIND_LAST", "length": 24, "unit": "TIME_UNIT_HOUR", "name": "device_x_merchant_att_ucard_24h"}]
+        }
+      ]
+    },
+    {
+      "meta_data": {"name": "device_x_ip_lreq_l", "team": "reference", "version": 1},
+      "entity": "device_x_ip",
+      "entity_version": 1,
+      "sources": [{"events": {"event_types": ["digital.login.requested"], "query": {"selects": {"device_id": "data.device_id", "ip": "data.ip"}}}}],
+      "aggregations": [
+        {
+          "operation": "OPERATION_COUNT",
+          "include_current": true,
+          "windows": [{"kind": "WINDOW_KIND_LAST", "length": 1, "unit": "TIME_UNIT_HOUR", "name": "device_x_ip_lreq_cnt_1h"}]
+        }
+      ]
+    },
+    {
+      "meta_data": {"name": "device_x_beneficiary_ord_t", "team": "reference", "version": 1},
+      "entity": "device_x_beneficiary",
+      "entity_version": 1,
+      "sources": [
+        {
+          "events": {
+            "event_types": ["payment.order.requested"],
+            "query": {"selects": {"device_id": "data.device_id", "beneficiary_ref": "data.beneficiary_ref"}}
+          }
+        }
+      ],
+      "aggregations": [
+        {
+          "operation": "OPERATION_COUNT",
+          "include_current": true,
+          "windows": [{"kind": "WINDOW_KIND_LAST", "length": 24, "unit": "TIME_UNIT_HOUR", "name": "device_x_beneficiary_ord_cnt_24h"}]
+        }
+      ]
+    },
+    {
+      "meta_data": {"name": "ip_x_merchant_att1_e", "team": "reference", "version": 1},
+      "entity": "ip_x_merchant",
+      "entity_version": 1,
+      "sources": [
+        {
+          "events": {"event_types": ["card.ecom.auth.requested"], "query": {"selects": {"ip": "data.ip", "merchant_id": "data.merchant_id"}}}
+        }
+      ],
+      "aggregations": [
+        {
+          "operation": "OPERATION_COUNT",
+          "include_current": true,
+          "windows": [{"kind": "WINDOW_KIND_LAST", "length": 10, "unit": "TIME_UNIT_MINUTE", "name": "ip_x_merchant_att_cnt_10m"}]
+        }
+      ]
+    },
+    {
+      "meta_data": {"name": "ip_x_merchant_out_e", "team": "reference", "version": 1},
+      "entity": "ip_x_merchant",
+      "entity_version": 1,
+      "sources": [{"events": {"event_types": ["card.auth.completed"], "query": {"selects": {"ip": "data.ip", "merchant_id": "data.merchant_id"}}}}],
+      "aggregations": [
+        {
+          "operation": "OPERATION_COUNT",
+          "include_current": false,
+          "where": "!data.approved",
+          "windows": [{"kind": "WINDOW_KIND_LAST", "length": 1, "unit": "TIME_UNIT_HOUR", "name": "ip_x_merchant_out_decl_1h"}]
+        }
+      ]
+    },
+    {
+      "meta_data": {"name": "ip_x_beneficiary_ord_t", "team": "reference", "version": 1},
+      "entity": "ip_x_beneficiary",
+      "entity_version": 1,
+      "sources": [
+        {
+          "events": {"event_types": ["payment.order.requested"], "query": {"selects": {"ip": "data.ip", "beneficiary_ref": "data.beneficiary_ref"}}}
+        }
+      ],
+      "aggregations": [
+        {
+          "operation": "OPERATION_COUNT",
+          "include_current": true,
+          "windows": [{"kind": "WINDOW_KIND_LAST", "length": 24, "unit": "TIME_UNIT_HOUR", "name": "ip_x_beneficiary_ord_cnt_24h"}]
+        }
+      ]
+    },
+    {
+      "meta_data": {"name": "merchant_x_bin_att12_e", "team": "reference", "version": 1},
+      "entity": "merchant_x_bin",
+      "entity_version": 1,
+      "sources": [
+        {
+          "events": {
+            "event_types": ["card.ecom.auth.requested", "card.pos.auth.requested"],
+            "query": {"selects": {"merchant_id": "data.merchant_id", "bin": "data.bin"}}
+          }
+        }
+      ],
+      "aggregations": [
+        {
+          "operation": "OPERATION_COUNT",
+          "include_current": true,
+          "windows": [
+            {"kind": "WINDOW_KIND_LAST", "length": 1, "unit": "TIME_UNIT_MINUTE", "name": "merchant_x_bin_att_cnt_1m"},
+            {"kind": "WINDOW_KIND_LAST", "length": 10, "unit": "TIME_UNIT_MINUTE", "name": "merchant_x_bin_att_cnt_10m"},
+            {"kind": "WINDOW_KIND_LAST", "length": 1, "unit": "TIME_UNIT_HOUR", "name": "merchant_x_bin_att_cnt_1h"}
+          ]
+        }
+      ]
+    },
+    {
+      "meta_data": {"name": "merchant_x_bin_out_e", "team": "reference", "version": 1},
+      "entity": "merchant_x_bin",
+      "entity_version": 1,
+      "sources": [{"events": {"event_types": ["card.auth.completed"], "query": {"selects": {"merchant_id": "data.merchant_id", "bin": "data.bin"}}}}],
+      "aggregations": [
+        {
+          "operation": "OPERATION_COUNT",
+          "include_current": false,
+          "where": "!data.approved",
+          "windows": [
+            {"kind": "WINDOW_KIND_LAST", "length": 10, "unit": "TIME_UNIT_MINUTE", "name": "merchant_x_bin_out_decl_10m"},
+            {"kind": "WINDOW_KIND_LAST", "length": 1, "unit": "TIME_UNIT_HOUR", "name": "merchant_x_bin_out_decl_1h"}
+          ]
+        },
+        {
+          "operation": "OPERATION_COUNT",
+          "include_current": false,
+          "where": "data.response_code in [\"14\", \"54\", \"55\", \"59\", \"82\", \"N7\"]",
+          "windows": [{"kind": "WINDOW_KIND_LAST", "length": 1, "unit": "TIME_UNIT_HOUR", "name": "merchant_x_bin_out_fraud_1h"}]
+        }
+      ]
+    },
+    {
+      "meta_data": {"name": "merchant_x_ip_country_att1_e", "team": "reference", "version": 1},
+      "entity": "merchant_x_ip_country",
+      "entity_version": 1,
+      "sources": [
+        {
+          "events": {
+            "event_types": ["card.ecom.auth.requested"],
+            "query": {"selects": {"merchant_id": "data.merchant_id", "ip_country": "data.ip_country"}}
+          }
+        }
+      ],
+      "aggregations": [
+        {
+          "operation": "OPERATION_COUNT",
+          "include_current": true,
+          "windows": [
+            {"kind": "WINDOW_KIND_LAST", "length": 1, "unit": "TIME_UNIT_HOUR", "name": "merchant_x_ip_country_att_cnt_1h"},
+            {"kind": "WINDOW_KIND_LAST", "length": 30, "unit": "TIME_UNIT_DAY", "name": "merchant_x_ip_country_att_cnt_30d"}
+          ]
+        }
+      ]
+    }
+  ],
+  "joins": [
+    {
+      "meta_data": {
+        "name": "card_ecom_auth_requested",
+        "team": "reference",
+        "version": 1,
+        "description": "reference-workload.md section 5.1, online card authorisation"
+      },
+      "event_types": ["card.ecom.auth.requested"],
+      "parts": [
+        {"group_by": "card_att123_e", "version": 1, "key_mapping": {"card_ref": "data.card_ref"}},
+        {"group_by": "card_out_e", "version": 1, "key_mapping": {"card_ref": "data.card_ref"}},
+        {"group_by": "card_att12_e", "version": 1, "key_mapping": {"card_ref": "data.card_ref"}},
+        {"group_by": "card_ref_e", "version": 1, "key_mapping": {"card_ref": "data.card_ref"}},
+        {"group_by": "card_sca_e", "version": 1, "key_mapping": {"card_ref": "data.card_ref"}},
+        {"group_by": "card_cact_e", "version": 1, "key_mapping": {"card_ref": "data.card_ref"}},
+        {"group_by": "card_wal_e", "version": 1, "key_mapping": {"card_ref": "data.card_ref"}},
+        {"group_by": "customer_att123_e", "version": 1, "key_mapping": {"customer_id": "data.customer_id"}},
+        {"group_by": "customer_out_e", "version": 1, "key_mapping": {"customer_id": "data.customer_id"}},
+        {"group_by": "customer_lout_etl", "version": 1, "key_mapping": {"customer_id": "data.customer_id"}},
+        {"group_by": "customer_prf_et", "version": 1, "key_mapping": {"customer_id": "data.customer_id"}},
+        {"group_by": "customer_prf_etl", "version": 1, "key_mapping": {"customer_id": "data.customer_id"}},
+        {"group_by": "customer_prf_e", "version": 1, "key_mapping": {"customer_id": "data.customer_id"}},
+        {"group_by": "customer_rst_etl", "version": 1, "key_mapping": {"customer_id": "data.customer_id"}},
+        {"group_by": "account_out_e", "version": 1, "key_mapping": {"account_id": "data.account_id"}},
+        {"group_by": "account_ref_e", "version": 1, "key_mapping": {"account_id": "data.account_id"}},
+        {"group_by": "account_att123_e", "version": 1, "key_mapping": {"account_id": "data.account_id"}},
+        {"group_by": "device_att1_e", "version": 1, "key_mapping": {"device_id": "data.device_id"}},
+        {"group_by": "device_out_e", "version": 1, "key_mapping": {"device_id": "data.device_id"}},
+        {"group_by": "device_dsa_etl", "version": 1, "key_mapping": {"device_id": "data.device_id"}},
+        {"group_by": "device_dsa_el", "version": 1, "key_mapping": {"device_id": "data.device_id"}},
+        {"group_by": "device_dsa_e", "version": 1, "key_mapping": {"device_id": "data.device_id"}},
+        {"group_by": "ip_att1_e", "version": 1, "key_mapping": {"ip": "data.ip"}},
+        {"group_by": "ip_out_e", "version": 1, "key_mapping": {"ip": "data.ip"}},
+        {"group_by": "ip_lout_etl", "version": 1, "key_mapping": {"ip": "data.ip"}},
+        {"group_by": "merchant_att12_e", "version": 1, "key_mapping": {"merchant_id": "data.merchant_id"}},
+        {"group_by": "merchant_out_e", "version": 1, "key_mapping": {"merchant_id": "data.merchant_id"}},
+        {"group_by": "contact_att1_e", "version": 1, "key_mapping": {"contact_hash": "data.email_hash"}},
+        {"group_by": "contact_prf_e", "version": 1, "key_mapping": {"contact_hash": "data.email_hash"}},
+        {
+          "group_by": "card_x_merchant_att12_e",
+          "version": 1,
+          "key_mapping": {"card_ref": "data.card_ref", "merchant_id": "data.merchant_id"}
+        },
+        {"group_by": "card_x_merchant_out_e", "version": 1, "key_mapping": {"card_ref": "data.card_ref", "merchant_id": "data.merchant_id"}},
+        {"group_by": "card_x_mcc_out_e", "version": 1, "key_mapping": {"card_ref": "data.card_ref", "mcc": "data.mcc"}},
+        {
+          "group_by": "card_x_merchant_country_out_e",
+          "version": 1,
+          "key_mapping": {"card_ref": "data.card_ref", "merchant_country": "data.merchant_country"}
+        },
+        {
+          "group_by": "card_x_merchant_country_att12_e",
+          "version": 1,
+          "key_mapping": {"card_ref": "data.card_ref", "merchant_country": "data.merchant_country"}
+        },
+        {"group_by": "card_x_device_out_e", "version": 1, "key_mapping": {"card_ref": "data.card_ref", "device_id": "data.device_id"}},
+        {"group_by": "card_x_device_att1_e", "version": 1, "key_mapping": {"card_ref": "data.card_ref", "device_id": "data.device_id"}},
+        {"group_by": "card_x_ip_att1_e", "version": 1, "key_mapping": {"card_ref": "data.card_ref", "ip": "data.ip"}},
+        {"group_by": "card_x_ip_out_e", "version": 1, "key_mapping": {"card_ref": "data.card_ref", "ip": "data.ip"}},
+        {
+          "group_by": "customer_x_merchant_out_e",
+          "version": 1,
+          "key_mapping": {"customer_id": "data.customer_id", "merchant_id": "data.merchant_id"}
+        },
+        {
+          "group_by": "customer_x_device_lout_etl",
+          "version": 1,
+          "key_mapping": {"customer_id": "data.customer_id", "device_id": "data.device_id"}
+        },
+        {
+          "group_by": "customer_x_device_out_e",
+          "version": 1,
+          "key_mapping": {"customer_id": "data.customer_id", "device_id": "data.device_id"}
+        },
+        {"group_by": "customer_x_ip_lout_etl", "version": 1, "key_mapping": {"customer_id": "data.customer_id", "ip": "data.ip"}},
+        {"group_by": "customer_x_ip_att1_e", "version": 1, "key_mapping": {"customer_id": "data.customer_id", "ip": "data.ip"}},
+        {
+          "group_by": "customer_x_ip_country_lout_etl",
+          "version": 1,
+          "key_mapping": {"customer_id": "data.customer_id", "ip_country": "data.ip_country"}
+        },
+        {
+          "group_by": "customer_x_ip_country_out_e",
+          "version": 1,
+          "key_mapping": {"customer_id": "data.customer_id", "ip_country": "data.ip_country"}
+        },
+        {
+          "group_by": "device_x_merchant_att1_e",
+          "version": 1,
+          "key_mapping": {"device_id": "data.device_id", "merchant_id": "data.merchant_id"}
+        },
+        {"group_by": "ip_x_merchant_att1_e", "version": 1, "key_mapping": {"ip": "data.ip", "merchant_id": "data.merchant_id"}},
+        {"group_by": "ip_x_merchant_out_e", "version": 1, "key_mapping": {"ip": "data.ip", "merchant_id": "data.merchant_id"}},
+        {"group_by": "merchant_x_bin_att12_e", "version": 1, "key_mapping": {"merchant_id": "data.merchant_id", "bin": "data.bin"}},
+        {"group_by": "merchant_x_bin_out_e", "version": 1, "key_mapping": {"merchant_id": "data.merchant_id", "bin": "data.bin"}},
+        {
+          "group_by": "merchant_x_ip_country_att1_e",
+          "version": 1,
+          "key_mapping": {"merchant_id": "data.merchant_id", "ip_country": "data.ip_country"}
+        }
+      ],
+      "derivations": [
+        {
+          "name": "amt_to_avg_90d",
+          "expression": "double(data.billing_amount) / f.card_out_avg_90d",
+          "type": "VALUE_TYPE_DOUBLE",
+          "missing": "-1"
+        },
+        {
+          "name": "amt_dev2_90d",
+          "expression": "(double(data.billing_amount) - f.card_out_avg_90d) * (double(data.billing_amount) - f.card_out_avg_90d) / f.card_out_var_90d",
+          "type": "VALUE_TYPE_DOUBLE",
+          "missing": "-1"
+        },
+        {"name": "spend_today_incl", "expression": "f.card_out_sum_td + double(data.billing_amount)", "type": "VALUE_TYPE_DOUBLE"},
+        {
+          "name": "decline_ratio_24h",
+          "expression": "f.card_out_decl_24h / f.card_att_cnt_24h",
+          "type": "VALUE_TYPE_DOUBLE",
+          "missing": "-1"
+        },
+        {"name": "new_merchant", "expression": "f.card_x_merchant_out_appr_365d == 0", "type": "VALUE_TYPE_BOOL", "missing": "false"},
+        {"name": "new_country", "expression": "f.card_x_merchant_country_out_appr_365d == 0", "type": "VALUE_TYPE_BOOL", "missing": "false"},
+        {
+          "name": "new_device",
+          "expression": "f.card_x_device_out_appr_365d == 0 && f.customer_x_device_lout_ok_90d == 0",
+          "type": "VALUE_TYPE_BOOL",
+          "missing": "false"
+        },
+        {"name": "night_share_30d", "expression": "f.card_att_night_30d / f.card_att_cnt_30d", "type": "VALUE_TYPE_DOUBLE", "missing": "-1"},
+        {
+          "name": "merchant_hour_jump",
+          "expression": "f.merchant_att_cnt_th / f.merchant_att_cnt_ph",
+          "type": "VALUE_TYPE_DOUBLE",
+          "missing": "-1"
+        },
+        {
+          "name": "merchant_ipcountry_share",
+          "expression": "f.merchant_x_ip_country_att_cnt_30d / f.merchant_att_cnt_30d",
+          "type": "VALUE_TYPE_DOUBLE",
+          "missing": "-1"
+        },
+        {
+          "name": "takeover_then_spend",
+          "expression": "(f.customer_prf_contact_24h + f.customer_rst_cnt_24h) > 0 && f.card_att_cnt_1h >= 3",
+          "type": "VALUE_TYPE_BOOL",
+          "missing": "false"
+        },
+        {
+          "name": "account_month_ratio",
+          "expression": "f.account_out_sum_tm / f.account_out_sum_pm",
+          "type": "VALUE_TYPE_DOUBLE",
+          "missing": "-1"
+        },
+        {"name": "refund_ratio_30d", "expression": "f.card_ref_cnt_30d / f.card_out_appr_30d", "type": "VALUE_TYPE_DOUBLE", "missing": "-1"},
+        {
+          "name": "bin_decline_ratio_10m",
+          "expression": "f.merchant_x_bin_out_decl_10m / f.merchant_x_bin_att_cnt_10m",
+          "type": "VALUE_TYPE_DOUBLE",
+          "missing": "-1"
+        }
+      ]
+    },
+    {
+      "meta_data": {
+        "name": "payment_order_requested",
+        "team": "reference",
+        "version": 1,
+        "description": "reference-workload.md section 5.2, third-party transfer"
+      },
+      "event_types": ["payment.order.requested"],
+      "parts": [
+        {"group_by": "customer_lout_etl", "version": 1, "key_mapping": {"customer_id": "data.customer_id"}},
+        {"group_by": "customer_prf_et", "version": 1, "key_mapping": {"customer_id": "data.customer_id"}},
+        {"group_by": "customer_prf_etl", "version": 1, "key_mapping": {"customer_id": "data.customer_id"}},
+        {"group_by": "customer_rst_etl", "version": 1, "key_mapping": {"customer_id": "data.customer_id"}},
+        {"group_by": "customer_ord_t", "version": 1, "key_mapping": {"customer_id": "data.customer_id"}},
+        {"group_by": "customer_ordc_t", "version": 1, "key_mapping": {"customer_id": "data.customer_id"}},
+        {"group_by": "customer_ben_t", "version": 1, "key_mapping": {"customer_id": "data.customer_id"}},
+        {"group_by": "customer_prf_t", "version": 1, "key_mapping": {"customer_id": "data.customer_id"}},
+        {"group_by": "customer_otp_tl", "version": 1, "key_mapping": {"customer_id": "data.customer_id"}},
+        {"group_by": "account_ordc_t", "version": 1, "key_mapping": {"account_id": "data.account_id"}},
+        {"group_by": "account_ord_t", "version": 1, "key_mapping": {"account_id": "data.account_id"}},
+        {"group_by": "account_crd_t", "version": 1, "key_mapping": {"account_id": "data.account_id"}},
+        {"group_by": "device_dsa_etl", "version": 1, "key_mapping": {"device_id": "data.device_id"}},
+        {"group_by": "device_lout_t", "version": 1, "key_mapping": {"device_id": "data.device_id"}},
+        {"group_by": "ip_lout_etl", "version": 1, "key_mapping": {"ip": "data.ip"}},
+        {"group_by": "ip_lout_t", "version": 1, "key_mapping": {"ip": "data.ip"}},
+        {"group_by": "beneficiary_ord_t", "version": 1, "key_mapping": {"beneficiary_ref": "data.beneficiary_ref"}},
+        {"group_by": "beneficiary_ordc_t", "version": 1, "key_mapping": {"beneficiary_ref": "data.beneficiary_ref"}},
+        {
+          "group_by": "customer_x_device_lout_etl",
+          "version": 1,
+          "key_mapping": {"customer_id": "data.customer_id", "device_id": "data.device_id"}
+        },
+        {"group_by": "customer_x_ip_lout_etl", "version": 1, "key_mapping": {"customer_id": "data.customer_id", "ip": "data.ip"}},
+        {
+          "group_by": "customer_x_ip_country_lout_etl",
+          "version": 1,
+          "key_mapping": {"customer_id": "data.customer_id", "ip_country": "data.ip_country"}
+        },
+        {
+          "group_by": "customer_x_beneficiary_ordc_t",
+          "version": 1,
+          "key_mapping": {"customer_id": "data.customer_id", "beneficiary_ref": "data.beneficiary_ref"}
+        },
+        {
+          "group_by": "customer_x_beneficiary_ben_t",
+          "version": 1,
+          "key_mapping": {"customer_id": "data.customer_id", "beneficiary_ref": "data.beneficiary_ref"}
+        },
+        {
+          "group_by": "customer_x_beneficiary_bank_ordc_t",
+          "version": 1,
+          "key_mapping": {"customer_id": "data.customer_id", "beneficiary_bank": "data.beneficiary_bank"}
+        },
+        {
+          "group_by": "account_x_beneficiary_ordc_t",
+          "version": 1,
+          "key_mapping": {"account_id": "data.account_id", "beneficiary_ref": "data.beneficiary_ref"}
+        },
+        {
+          "group_by": "device_x_beneficiary_ord_t",
+          "version": 1,
+          "key_mapping": {"device_id": "data.device_id", "beneficiary_ref": "data.beneficiary_ref"}
+        },
+        {"group_by": "ip_x_beneficiary_ord_t", "version": 1, "key_mapping": {"ip": "data.ip", "beneficiary_ref": "data.beneficiary_ref"}}
+      ],
+      "derivations": [
+        {
+          "name": "amt_to_avg_90d",
+          "expression": "double(data.amount) / f.customer_ordc_avg_90d",
+          "type": "VALUE_TYPE_DOUBLE",
+          "missing": "-1"
+        },
+        {
+          "name": "amt_dev2_90d",
+          "expression": "(double(data.amount) - f.customer_ordc_avg_90d) * (double(data.amount) - f.customer_ordc_avg_90d) / f.customer_ordc_var_90d",
+          "type": "VALUE_TYPE_DOUBLE",
+          "missing": "-1"
+        },
+        {"name": "spend_today_incl", "expression": "f.customer_ordc_sum_td + double(data.amount)", "type": "VALUE_TYPE_DOUBLE"},
+        {
+          "name": "new_beneficiary",
+          "expression": "f.customer_x_beneficiary_ordc_cnt_365d == 0",
+          "type": "VALUE_TYPE_BOOL",
+          "missing": "false"
+        },
+        {
+          "name": "fresh_beneficiary",
+          "expression": "f.customer_x_beneficiary_ben_cnt_24h > 0",
+          "type": "VALUE_TYPE_BOOL",
+          "missing": "false"
+        },
+        {
+          "name": "takeover_chain",
+          "expression": "(f.customer_rst_cnt_24h + f.customer_prf_contact_24h + f.customer_prf_bind_7d) > 0 && f.new_beneficiary && f.customer_x_device_lout_ok_90d == 0",
+          "type": "VALUE_TYPE_BOOL",
+          "missing": "false"
+        },
+        {"name": "mule_inbound", "expression": "f.beneficiary_ord_ucust_24h", "type": "VALUE_TYPE_DOUBLE"},
+        {
+          "name": "pass_through",
+          "expression": "f.account_ordc_sum_td / f.account_crd_sum_24h",
+          "type": "VALUE_TYPE_DOUBLE",
+          "missing": "-1"
+        }
+      ]
+    },
+    {
+      "meta_data": {"name": "digital_login_requested", "team": "reference", "version": 1, "description": "reference-workload.md section 5.3, log-in"},
+      "event_types": ["digital.login.requested"],
+      "parts": [
+        {"group_by": "customer_lout_etl", "version": 1, "key_mapping": {"customer_id": "data.customer_id"}},
+        {"group_by": "customer_lout_l", "version": 1, "key_mapping": {"customer_id": "data.customer_id"}},
+        {"group_by": "customer_prf_etl", "version": 1, "key_mapping": {"customer_id": "data.customer_id"}},
+        {"group_by": "customer_rst_etl", "version": 1, "key_mapping": {"customer_id": "data.customer_id"}},
+        {"group_by": "customer_otp_tl", "version": 1, "key_mapping": {"customer_id": "data.customer_id"}},
+        {"group_by": "customer_lreq_l", "version": 1, "key_mapping": {"customer_id": "data.customer_id"}},
+        {"group_by": "device_dsa_etl", "version": 1, "key_mapping": {"device_id": "data.device_id"}},
+        {"group_by": "device_dsa_el", "version": 1, "key_mapping": {"device_id": "data.device_id"}},
+        {"group_by": "device_lreq_l", "version": 1, "key_mapping": {"device_id": "data.device_id"}},
+        {"group_by": "device_lout_l", "version": 1, "key_mapping": {"device_id": "data.device_id"}},
+        {"group_by": "ip_lout_etl", "version": 1, "key_mapping": {"ip": "data.ip"}},
+        {"group_by": "ip_lout_l", "version": 1, "key_mapping": {"ip": "data.ip"}},
+        {"group_by": "ip_lreq_l", "version": 1, "key_mapping": {"ip": "data.ip"}},
+        {
+          "group_by": "customer_x_device_lout_etl",
+          "version": 1,
+          "key_mapping": {"customer_id": "data.customer_id", "device_id": "data.device_id"}
+        },
+        {
+          "group_by": "customer_x_device_lout_l",
+          "version": 1,
+          "key_mapping": {"customer_id": "data.customer_id", "device_id": "data.device_id"}
+        },
+        {"group_by": "customer_x_ip_lout_etl", "version": 1, "key_mapping": {"customer_id": "data.customer_id", "ip": "data.ip"}},
+        {
+          "group_by": "customer_x_ip_country_lout_etl",
+          "version": 1,
+          "key_mapping": {"customer_id": "data.customer_id", "ip_country": "data.ip_country"}
+        },
+        {"group_by": "customer_x_ip_asn_lout_l", "version": 1, "key_mapping": {"customer_id": "data.customer_id", "ip_asn": "data.ip_asn"}},
+        {"group_by": "device_x_ip_lreq_l", "version": 1, "key_mapping": {"device_id": "data.device_id", "ip": "data.ip"}}
+      ],
+      "derivations": [
+        {
+          "name": "fail_ratio_1h",
+          "expression": "f.customer_lout_fail_1h / f.customer_lreq_cnt_1h",
+          "type": "VALUE_TYPE_DOUBLE",
+          "missing": "-1"
+        },
+        {"name": "new_device", "expression": "f.customer_x_device_lout_ok_365d == 0", "type": "VALUE_TYPE_BOOL", "missing": "false"},
+        {"name": "new_country", "expression": "f.customer_x_ip_country_lout_ok_365d == 0", "type": "VALUE_TYPE_BOOL", "missing": "false"},
+        {"name": "new_network", "expression": "f.customer_x_ip_asn_lout_ok_90d == 0", "type": "VALUE_TYPE_BOOL", "missing": "false"},
+        {"name": "shared_device", "expression": "f.device_lreq_ucust_24h >= 3", "type": "VALUE_TYPE_BOOL", "missing": "false"},
+        {"name": "stuffing_ip", "expression": "f.ip_lout_fail_1h / f.ip_lreq_cnt_1h", "type": "VALUE_TYPE_DOUBLE", "missing": "-1"}
+      ]
+    }
+  ]
+}
