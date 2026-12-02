@@ -37,3 +37,22 @@ Source revision `9647bb9ba3df10eed444558195a4bcf4289baca5` under `D:/References/
 | `src/backend/commands/indexcmds.c`, `DefineIndex` | A partitioned table's unique constraint must include the partitioning key. A receipt indexed by cohort and ID cannot reject a replay across cohorts unless the cohort is stable by construction. [Partitioning documentation](https://www.postgresql.org/docs/18/ddl-partitioning.html) |
 
 KurrentDB, RocksDB, Badger, QuestDB, Akumuli and TigerBeetle are deferred comparison inputs. The current candidate requires neither another storage engine nor a PostgreSQL extension. Revisit an external mechanism only for a named bottleneck demonstrated by a physical prototype.
+
+## Durable slice settlement
+
+Inventory confirmed read-only local trees for `chronon-zipline/chronon-main`, `postgres`, `pgjdbc`, `sliding-window-aggregators`, `btrdb-server`, `Akumuli`, `KurrentDB`, `rocksdb`, `OpenMLDB`, `questdb`, `tigerbeetle` and `badger`. The existing evidence above determines which concrete mechanisms matter now. TigerStyle's explicit bounds and deterministic failure checks apply to this Java/SQL slice. Its language-specific conventions do not define the Java API. [Local TigerStyle reference](../docs/TIGERSTYLE.md)
+
+- PostgreSQL `src/backend/commands/sequence.c:nextval_internal` allocates independently of transaction completion. Committing a larger allocation first and compacting through it would lose a later-committing smaller allocation. Serialize the sequence through an entity's head row. `src/backend/access/transam/xact.c` governs local WAL flush on synchronous commit. Keep PostgreSQL's transaction and recovery implementation. [Transaction isolation](https://www.postgresql.org/docs/current/transaction-iso.html)
+- `src/backend/access/heap/heapam_visibility.c:HeapTupleSatisfiesVacuum` and `src/backend/storage/ipc/procarray.c:GetOldestNonRemovableTransactionId` protect old row versions while snapshots need them. `src/backend/commands/tablecmds.c:ATExecDetachPartition` and `DetachPartitionFinalize` coordinate separate DDL lifecycle steps. Atomic row replacement and a covered prefix can share one transaction now. Physical partition retirement needs its own reader-fence experiment.
+- Chronon `SawtoothOnlineAggregator.scala:lambdaAggregateIr`, blob `8965151ef18e3b4261c8e4fdf07c0652f644c074`, combines historical and streaming state at a time-based cutoff. Its aggregate IR is useful prior art. This engine retains the existing Java band and aggregate implementation and uses PostgreSQL commit coverage, which admits an earlier event timestamp after a newer one has been published. No external source is vendored into this slice. Chronon is Apache 2.0; PostgreSQL and pgJDBC remain external infrastructure and dependency.
+
+## Authoring and serving reference
+
+The local Chronon snapshot exposes a Python authoring façade for projections, aggregations, windows and joins. Its compiler emits Thrift-schema JSON. The checked serving path uses Vert.x HTTP and a Java wrapper around the Scala fetcher. The portable concepts are typed source projections, keyed groups and named fetches over registered definitions. Velocity Store's Java service will use native Protocol Buffers messages and generated gRPC bindings. [Authored definition ADR](../adr/0002-user-authored-definitions.md)
+
+| Under `D:/References/chronon-zipline/chronon-main` | Git blob fingerprint |
+| --- | --- |
+| `python/src/ai/chronon/types.py` | `b6fb324831cf4697a5c66e2d0cb7cb548ec95270` |
+| `python/src/ai/chronon/cli/compile/compiler.py` | `e342a04783846581fc65138bc4e5defb50a8b841` |
+| `service/src/main/java/ai/chronon/service/FetcherVerticle.java` | `95f967b123806a0f0c22b8e69ceebbc61fc1c05b` |
+| `online/src/main/java/ai/chronon/online/JavaFetcher.java` | `69b912d3330e10588d9cda95bbc270154ec054a9` |

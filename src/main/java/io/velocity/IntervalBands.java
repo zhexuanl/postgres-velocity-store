@@ -61,6 +61,18 @@ final class IntervalBands {
         return ranges;
     }
 
+    List<Window> elementaryRanges() {
+        List<Window> ranges = new ArrayList<>();
+        Map.Entry<Long, AggregateState> previous = null;
+        for (var endpoint : bands.entrySet()) {
+            if (previous != null && previous.getValue() != null) {
+                ranges.add(new Window(previous.getKey(), endpoint.getKey()));
+            }
+            previous = endpoint;
+        }
+        return ranges;
+    }
+
     boolean intersects(long start, long end) {
         var band = bands.floorEntry(start);
         if (band != null && band.getValue() != null) {

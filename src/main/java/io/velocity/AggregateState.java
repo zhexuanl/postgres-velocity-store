@@ -40,6 +40,18 @@ final class AggregateState {
         return rows;
     }
 
+    static AggregateState fromTile(long rows, long amounts, BigInteger sum, Long min, Long max) {
+        AggregateState state = new AggregateState();
+        state.rows = rows;
+        state.amounts = amounts;
+        state.sum = sum;
+        if (amounts != 0) {
+            state.min = min;
+            state.max = max;
+        }
+        return state;
+    }
+
     Optional<Rational> finish(Op op) {
         if (amounts == 0 && op != Op.COUNT && op != Op.COUNT_AMOUNT) {
             return Optional.empty();

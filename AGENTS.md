@@ -190,6 +190,9 @@ Prefer single-file or single-test runs during iteration. Full suites are for the
 When the user corrects your approach, append a one-line rule here before ending the session. Write it concretely ("Always use X for Y"), never abstractly ("be careful with Y"). If an existing line already covers the correction, tighten it instead of adding a new one. Remove lines when the underlying issue goes away (model upgrades, refactors, process changes).
 
 - Keep specs in Markdown without OpenSpec. Use JetCheck for Java property tests.
+- For substantial work, assign scoped implementation to subagents and keep the lead responsible for contracts, orchestration, independent review, and integration. Reuse compatible reference code with its license obligations.
+- Treat the reference catalogue as a fixture. Users author feature definitions through an SDK. Execute in Java and use Protocol Buffers for gRPC contracts.
+- Apply [Java TigerStyle](docs/docs/TIGERSTYLE.md). State resource bounds, check invariants on both sides of storage, and verify failure paths on the real dependency.
 
 ---
 
